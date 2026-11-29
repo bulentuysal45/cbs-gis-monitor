@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261130_010618",
+      "gun": "30.11.2026",
+      "saat": "01:06",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "GIS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Biodiversity Specialist — Larsen & Toubro",
+          "ozet": "...roved monitoring protocols.Maintain biodiversity monitoring databases, field records, and GIS information.Analyze monitoring results and recommend corrective actions where required.En...",
+          "url": "https://uz.linkedin.com/jobs/view/biodiversity-specialist-at-larsen-toubro-4478565941",
+          "tarih": "Yayın Tarihi: 2026-11-24"
+        }
+      ]
+    },
+    {
       "id": "20261129_212734",
       "gun": "29.11.2026",
       "saat": "21:27",
@@ -989,26 +1009,6 @@
           "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Merkez'den iki faaliyet iznine iptal kararı - Haberizlenim",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUY5MGdQTGdBUldRLU05UzFheEsySVJNWWdEQ25obm5aOTVqYjFFdTF6QXoydmFlR002ZzVFZlUxaUVkUjlOUmVnd1RVOFg3bklnUEE1aVNzbHZWR2p3WjZfcm5uTWE3OGtqbTF4alg5MXZpbmR6cnJMb3BkUnpFY1VmQ3hUdw?oc=5",
           "tarih": "Tue, 10 Nov 2026 22:10:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261114_225109",
-      "gun": "14.11.2026",
-      "saat": "22:51",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Bingöl'ün yol haritası: üniversite ve belediyeden veri odaklı akıllı şehir raporu - Aksiyon.com.TR",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bingöl'ün yol haritası: üniversite ve belediyeden veri odaklı akıllı şehir raporu - Aksiyon.com.TR",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQW8wTzhjU29Ga184QTVoZWpxVS1BdWhEMUNFdTZyY1J5dnZRT2NyeHpod1A4V0JOa204a19BRllxTzBqaGJaek5LUzNJZWRMRlN1QXh2Qlp1eWUxU3FPWlU5OUE0cjRjVnBGeldsM09pV3lBTkE4NFVvN2Yxb2oxTmhPTXNjXzZIZE1HQTN0OTNnNm1VWE1lQ1B6UUgxdmt6WEFLdHVIM2I5SFJWV0R2eFpmRmZOLVd6eUHSAboBQVVfeXFMUEFvME84Y1NvRmtfOEE1aGVqcVUtQXVoRDFDRXU2cmNSeXZ2UU9jcnh6aHdQOFdCTmttOGtfQUZZcU8wamhiWnpOS1MzSWVkTEZTdUF4dkJadXllMVNxT1pVOTlBNHI0Y1ZwRnpXbDNPaVd5QU5BODRVbzdmMW9qMU5oT01zY182SGRNR0EzdDkzZzZtVVhNZUNQelFIMXZrelhBS3R1SDNiOUhSVldEdnhaZkZmTi1XenlB?oc=5",
-          "tarih": "Wed, 11 Nov 2026 18:21:28 GMT"
         }
       ]
     }
