@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "20261203_151421",
+      "gun": "03.12.2026",
+      "saat": "15:14",
+      "ogun": "13:00 Öğle Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 6,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "KİLİS’TEN GELEN ÖĞRENCİLER BİNGÖL’DE DOĞA HARİKASI YÜZEN ADALAR’A HAYRAN KALDI - Yozgat Gazetesi",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: KİLİS’TEN GELEN ÖĞRENCİLER BİNGÖL’DE DOĞA HARİKASI YÜZEN ADALAR’A HAYRAN KALDI - Yozgat Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb25OeXdSVVNmY0Z4cGZRNE9ybDU4NHN1bGd0dlJnU1ZwVGNOX3k3UWxsNXBCcUVVdzJFOWpmZXVISGxmbUZramlVZ3l3QXZ0YTJ2dUlURWZDek5rQ0g5UkNFTEFmX0VTTkI0cVZKcnY1UzhCbFZta0F6MmJVUTdMSjlhSXZsTjNIUXJiZzY5Q1pOaEZSXzd3TUpFY0JCS04tRmpQbDFGdXJUOWRRckxzZV9wQmkxdUJ2dHk1VXptQ21IdGM4MlBBQnFYS0hTWDBYTE9OcA?oc=5",
+          "tarih": "Sun, 22 Nov 2026 09:07:15 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Artık atıklardaki plastik ambalajlar: Hollanda'nın bazı bölgelerinde tesis bunları ayırıyor - MojaNiderlandia.pl",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Artık atıklardaki plastik ambalajlar: Hollanda'nın bazı bölgelerinde tesis bunları ayırıyor - MojaNiderlandia.pl",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQak5VNnNvQmdaOXFBZGxuMW1zLURkM0NUc2dvbGgtVkRqWTdZVHgwX2FXbW5uZm0tMmRrRzBGaGd6YW03dE1IQTF1OEVUWHVocXZCUzV4cEwwNlRFdTdVa05Gb003a3JEN3d0OFE1RllhZFpsdG5udXc2STI4bXNQNmVra1FTLWlxRUVxbTFCNlZjZDZha21lcGVCSml6ME5KdTJBdlU5d3ZaaVc1YXQwQzZWclZDaXZoSmJaTU9FT0sxa3RHOGlibXNfaVRzUQ?oc=5",
+          "tarih": "Sat, 28 Nov 2026 15:30:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Geleceğin şehirleri masaya yatırıldı - Erzurum Pusula Gazetesi",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Geleceğin şehirleri masaya yatırıldı - Erzurum Pusula Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Y0VINExGM0RqN2pJdGhTUG1JWXcyXzJjRnVYU3NGNGZsaU5FR0h5VXFaOFJEeFpNNnZxZmYyVHZ0RVJlTVdCeVpNempjRDNvZEUyRlgtZEhLTVhYQ2d4TDc0d1NTdXJZaERaOWRWaFNGcG96Y2s5VHoyN2ZNUQ?oc=5",
+          "tarih": "Fri, 20 Nov 2026 06:09:50 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "“Bingöl’ün geleceğini güçlü temeller üzerine inşa edeceğiz” - MİA Haber",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: “Bingöl’ün geleceğini güçlü temeller üzerine inşa edeceğiz” - MİA Haber",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQjN6Q2lVWE9Xc0lOSklTblU3bXBVQ2N4cHVNN2EtQWdZVlpBdGV4ei1FOVJOZVBSUnlPRmJDRFhBX2F2WG83QnlnZExYcEVuTHQ4Y0ZWekFqaFZHckJpZm43YW5VTC1uLTM0OXd3N3MxdWdLREltWEE5b0tTZW1Nak5WekxuWTEyQ1E0N1FjaVdrcDNrQ0ZLQw?oc=5",
+          "tarih": "Fri, 20 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Muğla'nın kültürel mirası 13 ilçede kayıt altına alınacak - DHA | Demirören Haber Ajansı",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Muğla'nın kültürel mirası 13 ilçede kayıt altına alınacak - DHA | Demirören Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFBtTEhZRFVHaEtOdEs4b192eHpZZ2RsVEpkeHRyaVpYMnM2VV9CR3RwVVBWbDJHOWJ2WkJRS1VLUWM4SWtBblFycGp1eFJ1X3ZsYTFuT3B5LTBMNVV2UTdzTlVJelk5aW9wVklRUlRfSF9sUWp4VWp3UUhsMWx2Y1pwYkRaeGJMSjMwSUVJemlXaElwdVdjR1dGeDlfYk0?oc=5",
+          "tarih": "Tue, 01 Dec 2026 12:24:37 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Trump: US will sell F-35s to Turkey, S-400s to go - Crisis Monitor",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Trump: US will sell F-35s to Turkey, S-400s to go - Crisis Monitor",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmpHWmMtbkpQT0l0N2dabC0zRElZYkd3cVJKZllLSjQtamRadF83QXpNWExzR1hyV0I5OHlsRmJTUl9RV1FvZl82LVJBeDNPVDhYYnFRSVFkM0IwMEY4Q2VsV3FsWHdkR3FiS3Q2OVpoM1FHZThjZnkxS3cxNGRwazZ2MzlWY2VoVFp1aURrcVI?oc=5",
+          "tarih": "Tue, 01 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261203_073058",
       "gun": "03.12.2026",
       "saat": "07:30",
@@ -896,15 +966,6 @@
       "gun": "18.11.2026",
       "saat": "01:50",
       "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261117_215438",
-      "gun": "17.11.2026",
-      "saat": "21:54",
-      "ogun": "18:00 Akşam Maili",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
