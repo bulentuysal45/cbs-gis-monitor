@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261203_200830",
+      "gun": "03.12.2026",
+      "saat": "20:08",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Pasta kesildi, dijital haritalar masaya yattı - Kocaeli’de Dünya CBS Günü kutlandı - Kocaeli Kent Gazetesi",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Pasta kesildi, dijital haritalar masaya yattı - Kocaeli’de Dünya CBS Günü kutlandı - Kocaeli Kent Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yajg0V1RybXVLUGprRXpFUjJxa3EtcktSQVJVcG83YmVxdFNNcHNXbklJQThTbHhaSGdyaVVmcVprV0VsXzh4TzdGUEFfMHhYRWxhNUI2ejZyV1dQMG02YWJhQXlaS2EzM1dGeTdIajdzVVZF?oc=5",
+          "tarih": "Thu, 03 Dec 2026 16:33:53 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "COP31'de deniz çayırları için kritik çağrı: Haritalamadan korumaya geçilmeli - Deniz Haber",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: COP31'de deniz çayırları için kritik çağrı: Haritalamadan korumaya geçilmeli - Deniz Haber",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2RHcjNhTy1PNDhQQnM2b19MRzZ0ZHpTUVRMMkl3dkM1M3p1U1M4XzhCZ2xvUnpvWF81VVRuT1hXY3VjZWRlRXMxV3E1LV9CTU9tNnU1TWVXUXZPSXVfNm1lY3hycmVmM2NvV1hGSjd6ZE1hQVlXMDRoUHc4eUx1aGVrcmZtSkhsRDZwRlM1Rzc3YTZ0TDYzS1I2YUNRRGQ1aG9DTHpFOVQ4cXBJVVJyZ3RnSUVsbDcwX0E?oc=5",
+          "tarih": "Fri, 20 Nov 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261203_151421",
       "gun": "03.12.2026",
       "saat": "15:14",
@@ -960,15 +990,6 @@
           "tarih": "Wed, 18 Nov 2026 06:12:47 GMT"
         }
       ]
-    },
-    {
-      "id": "20261118_015025",
-      "gun": "18.11.2026",
-      "saat": "01:50",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
