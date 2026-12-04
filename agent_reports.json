@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261205_012538",
+      "gun": "05.12.2026",
+      "saat": "01:25",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Kocaeli'nin dijital haritası CBS ile şekilleniyor - bursa.news",
+          "ozet": "🤖 Ajan Özeti: Kocaeli'de kentin mekansal verileri ve dijital haritası Coğrafi Bilgi Sistemleri (CBS) altyapısıyla güncellenerek akıllı şehir hizmetlerine entegre ediliyor.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUmFlUUQ3N3J6ZmJVRllKcWNWQktBLURvZVdPN2dCc29hckZzZW9kbDVMY0p5R2tCYjZfdkt1REwtNXdPUjZPZzdqcURZbWtJVDhNRThXU2tocHRoSFlXVzMzQWpIWm80MGVsdl9yVGd5UmNWZnNNSzVHR3ZWMVFNZUtsZUVvNjNjTHZxd3Atb2xBUDZT?oc=5",
+          "tarih": "Fri, 04 Dec 2026 06:40:49 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261204_213907",
       "gun": "04.12.2026",
       "saat": "21:39",
@@ -968,26 +988,6 @@
           "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Bolu'nun biyolojik çeşitliliği mercek altına alınacak! - TV Bolu",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHVIQ2xsZVFIeDJIeVRtRGt5Vi1TdWRPVkUyTFVmQkt4emJ1cFhHNmVPcG9GTHpfdkVhTGk2YzRvOWYzMlcyZHg1azdYMkdwbUJiMmFRc2pFU2RJTUpzekJBX1hLWWVJRGVkUGRpTkNERV9mOUhlOU8tV21FYXRadW9HMFgwaFU?oc=5",
           "tarih": "Thu, 19 Nov 2026 11:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261119_013215",
-      "gun": "19.11.2026",
-      "saat": "01:32",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "COP31'de Bodrum kıyılarındaki deniz çayırları gündeme alındı - Fethiye Haber",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: COP31'de Bodrum kıyılarındaki deniz çayırları gündeme alındı - Fethiye Haber",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGUzeEV2Yl9yeklXNm9pb245b05ncHFybDlQWUQ3Tm9pUjlWT3NSMWlNd3NfOUhEaVlMUF9SUXgxMHJhdDlwQ2V0RWlKdEVmd2d6ZW9fdWxoeFhLYXlTTmwtYk0xZG9XZDJ0ZVZ6VndWMXdYN2dWdFJGZkFqZG1nNmg1eWRXWFVpWTIweUZYMEF6T0hnakFLVHUwOVpHLTBBclJVStIBpAFBVV95cUxOOGUzeEV2Yl9yeklXNm9pb245b05ncHFybDlQWUQ3Tm9pUjlWT3NSMWlNd3NfOUhEaVlMUF9SUXgxMHJhdDlwQ2V0RWlKdEVmd2d6ZW9fdWxoeFhLYXlTTmwtYk0xZG9XZDJ0ZVZ6VndWMXdYN2dWdFJGZkFqZG1nNmg1eWRXWFVpWTIweUZYMEF6T0hnakFLVHUwOVpHLTBBclJVSg?oc=5",
-          "tarih": "Wed, 18 Nov 2026 17:02:02 GMT"
         }
       ]
     }
