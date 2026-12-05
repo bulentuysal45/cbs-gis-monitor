@@ -1,6 +1,66 @@
 {
   "reports": [
     {
+      "id": "20261206_011428",
+      "gun": "06.12.2026",
+      "saat": "01:14",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 5,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Dünya CBS Günü: Büyükşehir’in 5 CBS Projesi - İşte Kocaeli Gazetesi",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Dünya CBS Günü: Büyükşehir’in 5 CBS Projesi - İşte Kocaeli Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FY3cyN3ZCZTBFQ3JONWQ3Z0x4WWF6bGZfSFVTSFJ0ZkRqQm9UNEtPYlp4SGE3OW11YUlmNi1EaWpUUU5peHZGVm03bTMyY3JyUzl6eDR5dU9OQmtiUXJmRzhzdDlqVlE4dnZvNlRjdEdiT19Scnp3WUVnd9IBe0FVX3lxTE9FY3cyN3ZCZTBFQ3JONWQ3Z0x4WWF6bGZfSFVTSFJ0ZkRqQm9UNEtPYlp4SGE3OW11YUlmNi1EaWpUUU5peHZGVm03bTMyY3JyUzl6eDR5dU9OQmtiUXJmRzhzdDlqVlE4dnZvNlRjdEdiT19Scnp3WUVndw?oc=5",
+          "tarih": "Thu, 03 Dec 2026 18:49:57 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Kocaeli Büyükşehir Belediyesi CBS Günü’nü Etkinlikle Kutladı - Tirebolu Haber",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Kocaeli Büyükşehir Belediyesi CBS Günü’nü Etkinlikle Kutladı - Tirebolu Haber",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLU9xNDdxTFotMk9kb2dWOUVIcWIycjZBOUVXWUduWnBPSjRHRmJCM04wcWFVdW1PUEdQTUdBMllrdG9ZYkNOeGhHNG5BclFwcF9uWF9SeGM5bGZFT0RGWk0wRkt5SkNZdmhlcVJSTnhheWJxSG1wWlJZRW8tUFVMSWlqTVVEWXNIV1hzQjFhM1hYRFFk?oc=5",
+          "tarih": "Fri, 04 Dec 2026 09:23:05 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Büyükşehir’de “Dünya CBS Günü” kutlandı - Kocaeli Koz",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Büyükşehir’de “Dünya CBS Günü” kutlandı - Kocaeli Koz",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3FXQmVWQ1Z4V0tDcUZ3Q2p1d0I0RUtkMVJDbVZKaXBtaFA3UXMxb1hHWkEzOUs0dFdhUS1abklPLXRJZHVRa25uZTgxUFFRV2FnM3FmbUswaHZSU21wMWhrVzA3aU5TZ1BOeEFWR0hKVDF1eUROeTdzMG9qZWI2cDZ2MkUxM2ZMS0HSAYoBQVVfeXFMTTdxV0JlVkNWeFdLQ3FGd0NqdXdCNEVLZDFSQ21WSmlwbWhQN1FzMW9YR1pBMzlLNHRXYVEtWm5JTy10SWR1UWtubmU4MVBRUVdhZzNxZm1LMGh2UlNtcDFoa1cwN2lOU2dQTnhBVkdISlQxdXlETnk3czBvamViNnA2djJFMTNmTEtB?oc=5",
+          "tarih": "Fri, 04 Dec 2026 07:11:00 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Geographic Information Systems Project Engineer — Token Finansal Teknolojiler",
+          "ozet": "Geographic Information Systems Project Engineer (Token Finansal Teknolojiler) — Step into the future of fintech with us!...",
+          "url": "https://tr.linkedin.com/jobs/view/geographic-%C4%B1nformation-systems-project-engineer-at-token-finansal-teknolojiler-4495401327",
+          "tarih": "Yayın Tarihi: 2026-12-02"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Coğrafi Bilgi Sistemleri Uzmanı — Allianz Türkiye",
+          "ozet": "...niversitelerin Coğrafi Bilgi Sistemleri, Coğrafi Bilgi Teknolojileri, Uzaktan Algılama ve CBS, Jeodezi ve Fotogrametri Mühendisliği, Harita Mühendisliği, Geomatik Mühendisliği, Coğraf...",
+          "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemleri-uzman%C4%B1-at-allianz-t%C3%BCrkiye-4495471440",
+          "tarih": "Yayın Tarihi: 2026-12-03"
+        }
+      ]
+    },
+    {
       "id": "20261205_213537",
       "gun": "05.12.2026",
       "saat": "21:35",
@@ -869,36 +929,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261120_013748",
-      "gun": "20.11.2026",
-      "saat": "01:37",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 2,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "2027 Ulusal CBS Günü İçin Bayrak Gümüşhane’ye Teslim Edildi - Gümüşkoza Gazetesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: 2027 Ulusal CBS Günü İçin Bayrak Gümüşhane’ye Teslim Edildi - Gümüşkoza Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWm9PVTl6RzYzaHRlYWxaWVBZZk0zOHBLZ1hBUldiVENROGhXTS05LW55eUtITW9pa25OOF9MLU4xUGVEMkVRcm43MGF6OUNEVGc0cFR0TXNlLW9VNTU3b3BaeTFtSXpEMmpxSzRSaWhoM19ZRzVuaW1KaGZNM2g4TkNMTEZVeVk2cWU4Y3VVa3haUDNLamplSG9qbDZjdW1rVVJTS9IBqgFBVV95cUxNWTd0N0tWX1Y2MWJnRXhKd21abTB1NTE2YmwtR1dnR3ZuN2d2SVlnaGFTMFkybFB3azRUZk5EYlhjZDhrWVFlamRVY01fV2JBU3ZGcTdXdjJKNjNZamowZTd4cUZ5Mmg1VXNxSzR3MVg3eXNkaXg5MG5sbmNPclA1MGs3d0xDTk1tV2t2SjVuM0lNYVNpUk5VYTBNSC1XVXJlajlwTG9xZlFjZw?oc=5",
-          "tarih": "Thu, 19 Nov 2026 20:57:00 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Antalya Su ve Atıksu İdaresi (ASAT), COP31’de dijital su yönetimi ve akıllı altyapı vizyonunu paylaştı - Anka Haber",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Antalya Su ve Atıksu İdaresi (ASAT), COP31’de dijital su yönetimi ve akıllı altyapı vizyonunu paylaştı - Anka Haber",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlZJcWdyYWRMS3c5TnBBNnlia1NEMDRSSzR0NFk4eUkxdlh0YWViUlpwNjVnUW5xd2hWV2JWbUY5QUFDZEhSM2dhYlhKQ2JRLXljbExDRmR3UVhHejNvYnVNQUhRRkdaT0FjM1FJTXVUcWN3SEdLdmpQbGs4ZFp3QzFuR2hKa0ZMVXJzVXlfV2RUUkpZcV9CalFBdzR5Z1ZueGFoN1Q1ZmY0SkY4aG9UUnliWUR1VVlVOWtGRHdodzExSngwcGRueUNnSkwyRGI2dUE?oc=5",
-          "tarih": "Thu, 19 Nov 2026 09:30:19 GMT"
-        }
-      ]
     }
   ]
 }
