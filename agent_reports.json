@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "20261206_170705",
+      "gun": "06.12.2026",
+      "saat": "17:07",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 6,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'nın geleceği haritaya işlendi - A Gazete",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Bursa'nın geleceği haritaya işlendi - A Gazete",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN244N1g3OGNtZURIVWFEaC1ZVmRTM2FjQS1JWTBKV0UyRG96d3NBTGdxeEgxNmlQVDU2c1FJOUN0b2hOdWYzSHlrTlBVY0UwWmdZWlAzTXVwbUdHOTZXdXRwX0xkUWNTWnRaaHBRRFVDUzhtb1A3dzNfbk9INGo1WnYxS3Yydw?oc=5",
+          "tarih": "Sun, 06 Dec 2026 09:49:58 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'da Yeni Nesil Haritacılık Kongresi Düzenlendi - ajansturkhaber.com",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Bursa'da Yeni Nesil Haritacılık Kongresi Düzenlendi - ajansturkhaber.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXRkU2JWYjdadmd6bmFNM3cxQXI0RVZMc1hET0VEQlE0ZW43QTJtSzNRVFJvSGdJQ2l1eFBwZlFmM0RKcU9Bb2ktdk80eGpHRTZmMXRaTFJiV3A0WlAydHNhRnRKVHdZRkh5bjZUS1B4ZTVBYnRFT1l6cmNTNXVBLTVQMHFPVmRLNjFzejZGQWhISGotV0VLaEJ3?oc=5",
+          "tarih": "Sun, 06 Dec 2026 10:26:20 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'da şehirlerin geleceği masaya yatırıldı! Yeni nesil haritacılık kongresi düzenlendi - Bursada Bugün",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bursa'da şehirlerin geleceği masaya yatırıldı! Yeni nesil haritacılık kongresi düzenlendi - Bursada Bugün",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVpyaG80cDdGTVZ0allnbTdIbUlCTjRBMXQ2SDkzNzU0VVIwaDl5T1c5XzBkNEpCem56aGV2TjBJLU1PY3czR19fbEZ3VWJHaHZCQkEySFBvVTdGb2M0TWJQelJISWdPS0dmbms4dXJMOHlfMVYyTU1LWjNoMFR5ckFFTmJtUmxELXhkSExld0ZBRF9ZLXdCaElrUmZVREwzcFRpZTZOaFI3ejFqLWFST2NMX3NObWNmQThKUzAyMVdkQ2VTSHhUemtubVg2RXdPbmc1ZtIB1AFBVV95cUxPbVpyaG80cDdGTVZ0allnbTdIbUlCTjRBMXQ2SDkzNzU0VVIwaDl5T1c5XzBkNEpCem56aGV2TjBJLU1PY3czR19fbEZ3VWJHaHZCQkEySFBvVTdGb2M0TWJQelJISWdPS0dmbms4dXJMOHlfMVYyTU1LWjNoMFR5ckFFTmJtUmxELXhkSExld0ZBRF9ZLXdCaElrUmZVREwzcFRpZTZOaFI3ejFqLWFST2NMX3NObWNmQThKUzAyMVdkQ2VTSHhUemtubVg2RXdPbmc1Zg?oc=5",
+          "tarih": "Sun, 06 Dec 2026 09:06:10 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'da Yeni Nesil Haritacılık ve Coğrafi Bilgi Sistemleri Kongresi Gerçekleşti - gazetegundem.tr",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bursa'da Yeni Nesil Haritacılık ve Coğrafi Bilgi Sistemleri Kongresi Gerçekleşti - gazetegundem.tr",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjNwV256YzVJS0g2WWE5Q3I5OXE2T0FVbHViSDQxdHprbGxvNVdQbnN4aWxIX3dpVHBBWnZ4SFVzQkhZekF3ckIwa3ZYTk1nMXNPNk9RYXo1WTR0R2s0UU9XcjBzYmxDMWNVUkNRbnpGY3Q2V1ltemdGSzNBT2xkYnVrQkVSYlRqalBPVlBnWEd5WkFibnltVUtBSTh6bjlqLU1fc2MtV21ua1BISVcyNFNDZ2Vfd9IBuwFBVV95cUxPcVp3VE5hUnByaUR5ZlBJQmlsenhTNTZLZDllNEUycEMwN2pvRmtmZ0NtcnBES2x5V2k1Q3lrU01jTy1UYTl4TzV1cEdUZkp4TE5BZ2d2Wlg2dXFZcDVVQXJTSTgwR3ctUERXLXMyNTBCdE16SFF0d1hYbnA5cWxfMDY5ZFZCaFJjMVlaRzc3NGtobE83NTRPTGtrZ2tuTE9VbHJmcm1YblVDZEZicld0Y00zRC1lNkNwZEJz?oc=5",
+          "tarih": "Sun, 06 Dec 2026 10:22:56 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Kocaeli'de zemin ve itfaiye bilgileri ayrı dijital sistemlerde takip ediliyor - Çağdaş Kocaeli Gazetesi",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Kocaeli'de zemin ve itfaiye bilgileri ayrı dijital sistemlerde takip ediliyor - Çağdaş Kocaeli Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd01oM0pDQVFuVjFhZEZrcHk4OTdndFFaZGxldU9oeDdyV3lFWlh6LXU0dEFfbUxTZFZnckx3SndjblV2b3FWVmo3V0lvdWkzSmFCUTZDN0QwX3RnOXViQ3NrNjRzZVBmTWMzdGU5ZnMyX2tXVE9Tbm1uc0V5MWw1Wml4czExSXFQRlhqbE5tT05oZ9IBlwFBVV95cUxQZTU5dzhBa05XclVXUVBmWV9jbnFoWEJXTW8xdEwxQzRGMktZQmFsazNURTNua19sVzFkUWlTWGJHd291MUR6cVJOWGt6Mjl1cEctS2RGTzdGRVYyZDlXU1RzTnpOSXdackFpNy1MUWQxUzhiX2ZkZ1pkd2FUT1ExT044S0tvbzlScDlNck03ZC1UUEJwM1Jv?oc=5",
+          "tarih": "Thu, 03 Dec 2026 17:02:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "81 İl 81 ünlü haritası gündem oldu - Alanya Postası",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: 81 İl 81 ünlü haritası gündem oldu - Alanya Postası",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tWlpqNEVLT2xwUTl2dzNScl9veWpMdVlINmFNbGdDMVVYWDh1ZC1XNUJGTy1XTzZsYTBtWjdmdWtwSnNoRGlBSDdJWGhuUThZSDVWTkxldy1hRmd3WWk5VEV1a1NKNkhyQ28zdjFTdnpDdkZueXc?oc=5",
+          "tarih": "Sun, 06 Dec 2026 09:23:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261206_011428",
       "gun": "06.12.2026",
       "saat": "01:14",
@@ -920,15 +990,6 @@
           "tarih": "Thu, 19 Nov 2026 23:05:52 GMT"
         }
       ]
-    },
-    {
-      "id": "20261120_164547",
-      "gun": "20.11.2026",
-      "saat": "16:45",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
