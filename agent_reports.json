@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261207_011929",
+      "gun": "07.12.2026",
+      "saat": "01:19",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261206_212827",
       "gun": "06.12.2026",
       "saat": "21:28",
@@ -919,26 +928,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261121_011218",
-      "gun": "21.11.2026",
-      "saat": "01:12",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Gümüşhane Üniversitesi 2027 Ulusal CBS Günü’ne Ev Sahipliği Yapacak - Gümüşkoza Gazetesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Gümüşhane Üniversitesi 2027 Ulusal CBS Günü’ne Ev Sahipliği Yapacak - Gümüşkoza Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTN6ZnA4SF9Ha1VFazhFcVlWWEN4Nk55VUVCTlN1Z09lNkc1eHAwMUF1VWFUVGJLR1NUTHY4NXhadUx5bWhPNU5RTW1hbU40QXhwWWV4Z2xfZVJYX0ZXQklzSFJYXzNGV0gzTEZIdFk0enJhWUNQMGlrNWhnNDBXeUh2X0RvUTRSVU05d0FJbXpTYmY0RmNNcjByQnhqLWpZT3J5Zm5NMGl3MWNwQ08xLUhpYW3SAbQBQVVfeXFMT0kzemZwOEhfR2tVRWs4RXFZVlhDeDZOeVVFQk5TdWdPZTZHNXhwMDFBdVVhVFRiS0dTVEx2ODV4WnVMeW1oTzVOUU1tYW1ONEF4cFlleGdsX2VSWF9GV0JJc0hSWF8zRldIM0xGSHRZNHpyYVlDUDBpazVoZzQwV3lIdl9Eb1E0UlVNOXdBSW16U2JmNEZjTXIwckJ4ai1qWU9yeWZuTTBpdzFjcENPMS1IaWFt?oc=5",
-          "tarih": "Fri, 20 Nov 2026 19:30:00 GMT"
-        }
-      ]
     }
   ]
 }
