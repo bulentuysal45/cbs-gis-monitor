@@ -1,6 +1,46 @@
 {
   "reports": [
     {
+      "id": "20261207_193355",
+      "gun": "07.12.2026",
+      "saat": "19:33",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 3,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "81 İlin En Ünlü İsimleri Tek Haritada Toplandı - Taka Gazete",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: 81 İlin En Ünlü İsimleri Tek Haritada Toplandı - Taka Gazete",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0poemo2R3VvVS1YcUZuQ3NpbkxuTDJqV1laNGdYTnBwN1poMGI0bUJkaF9OYUQ2Q3VoY2sySVBwOWtSUURXWUFFQWktRllBX2lhNGNBcmZJcmduZnpydjlfd0Z6NWFWZHRKNUVUS1V2bEdLTVFQUnVwemlVVGRyWFp3?oc=5",
+          "tarih": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Ünlüler Haritasında Tokat'ı Murat Cemcir Temsil Etti - kelkitvadisi.com.tr",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Ünlüler Haritasında Tokat'ı Murat Cemcir Temsil Etti - kelkitvadisi.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTQtbUh2bUo1STdWX2xNRGJXX05ZcVMzSndjTUcxRlU1X1ZZMi1WLUdkTWNZOTNycFNqUHBMRXh2b25oSnFHN2NTeDlFMEstenczMTZLSTNZWGxrWnZoaW50V3puS08yRFQxWmJjbjhhMGZGTk9DVnMzZzRlbENmNzNtZjBNa2c3dlk4RkZNNTVXM2V1dmc?oc=5",
+          "tarih": "Sun, 06 Dec 2026 08:41:53 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Pakistan and Türkiye Discuss AI and Satellite Technology for Agriculture - UrduPoint",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Pakistan and Türkiye Discuss AI and Satellite Technology for Agriculture - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUzVVNERuQmFxMDdsQWZxTXkwMWE0S2FCdXFtcG9FNEVUZFlTNGRDQWpoMGZSZ3JkS05sLWxzQnBGdHBBV1poWXk0R29oU2EydzNLWjRKd1lDQ2VkNWtETndqYjFVdHB5N1lhTUlBV2xIci1meFlfSXJzcnhYT1QtazA5dkdiUjdIUFVHdVZjMTBIWDRyTGtKa2QxTQ?oc=5",
+          "tarih": "Mon, 07 Dec 2026 11:55:04 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261207_011929",
       "gun": "07.12.2026",
       "saat": "01:19",
@@ -915,15 +955,6 @@
       "id": "20261121_200404",
       "gun": "21.11.2026",
       "saat": "20:04",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261121_161113",
-      "gun": "21.11.2026",
-      "saat": "16:11",
       "ogun": "18:00 Akşam Maili",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
