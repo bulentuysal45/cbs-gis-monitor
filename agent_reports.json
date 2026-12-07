@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261208_023045",
+      "gun": "08.12.2026",
+      "saat": "02:30",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Pakistan, Türkiye explore cooperation in AI, satellite technology, smart agriculture - | Associated Press Of Pakistan",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Pakistan, Türkiye explore cooperation in AI, satellite technology, smart agriculture - | Associated Press Of Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXBicXptOWxfZHZUdFZTR0VPb3BhVUFtX1AtQmViMG9xRGgtQWFlT3hibW9IQVRmem5zZUtjWDRwamlQNXluOFhlME9vRUNLQk1TR3pTVmp2aW9aN05QWkxyNjE3WXRackExZGxrcjJMMjREdU1sMTBzOHBTWUFZNDNJNHo5NjI5RXNZV1loT3ZlcUMzTjByY2xFbjh4TUZsVW1JMVZIZjkxUy1YRnd6MjhOV1Y?oc=5",
+          "tarih": "Mon, 07 Dec 2026 12:32:57 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261207_193355",
       "gun": "07.12.2026",
       "saat": "19:33",
@@ -950,15 +970,6 @@
           "tarih": "Sat, 21 Nov 2026 12:33:00 GMT"
         }
       ]
-    },
-    {
-      "id": "20261121_200404",
-      "gun": "21.11.2026",
-      "saat": "20:04",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
