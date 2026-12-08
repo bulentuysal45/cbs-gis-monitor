@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261209_004150",
+      "gun": "09.12.2026",
+      "saat": "00:41",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Büyükşehir’de “Dünya CBS Günü” kutlandı - hedefgazetesi.com.tr",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Büyükşehir’de “Dünya CBS Günü” kutlandı - hedefgazetesi.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzUyNWxnamhEbC11NHVSZE95QVZZME1MOXl5N19fNVI0ZG0wTXdCdlhhU2xiTkhwbXlFcTRxTVNSd3hCalZGOXJWcG1oS20zT3VmWXp5eGQxYmVydmVhNW5mQnh2X09ad01IV3E3UTNkMnN4NjIyRTV6dmZHZ0gtNHRQTWJxUzdtZEpYbU5sN08?oc=5",
+          "tarih": "Fri, 04 Dec 2026 10:00:10 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa’da yeni nesil haritacılık kongresi düzenlendi - MUDANYA Gazetesi - MUDANYA Gazetesi",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Bursa’da yeni nesil haritacılık kongresi düzenlendi - MUDANYA Gazetesi - MUDANYA Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdkwtOE54SndCZzUtOV90RHFybm52VU5vZTlqZkRjTFBjcl9QYTBreHg5YWF3X3pmLVg2bFBxN2lpRmxYZnBId1dPVW1PcDdqd2ZpRC1YTS00UjR2NUllMTRMUUItVlVpTmVlSl80T0NLZzVIQm1ud1lFRmhQb0RzMG1Ecm9NYWpPbzJ0Vm5pVFdZSjlOUFNES1FGVjFhd9IBowFBVV95cUxQS01Lc1FoSkV1dDFUZFhyRzBUZ0FXTzBNZUE1ekRRNk5YR0RLNjBUODhpYUp0SkhYY0hVQ3UxRmZkeEdIZy1zT2VsZ0ctMTQ5c2xoOXRURGVfV2gwMUhaeDJtS0p3UklCcEFpTEZNZUl4UTZOMjZUOUlNa3JoaEZkZGZXcTJTWU03TE1hU252WDgwaWVWeS1XUHdrb0V2Nm1leGgw?oc=5",
+          "tarih": "Sun, 06 Dec 2026 10:30:05 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261208_190813",
       "gun": "08.12.2026",
       "saat": "19:08",
@@ -971,15 +1001,6 @@
           "tarih": "Wed, 18 Nov 2026 07:47:00 GMT"
         }
       ]
-    },
-    {
-      "id": "20261122_203438",
-      "gun": "22.11.2026",
-      "saat": "20:34",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
