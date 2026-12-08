@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261208_190813",
+      "gun": "08.12.2026",
+      "saat": "19:08",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Alternatif Bank İstanbul Kadroları İçin Yeni Personel Alım İlanları Yayımladı - Bankacıyım",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Alternatif Bank İstanbul Kadroları İçin Yeni Personel Alım İlanları Yayımladı - Bankacıyım",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXZJUzZma1M2Vml0MnpySmFkTDB2ZDFicm1iQXVZaG5JNDVVd0ZHUE9DaFdKWHQtZDlDN2YxT1RqckpkbWh3T2xNaUlURVdDcnFkQjBBRklGT3ZWMkVwQmVfcDJUN0lWZXg5dGsyQ3g3T3R5dUVsYzBTdjJfX0s5bHBheWViTmt3RnVkbmFvVWQtRnhlcGpBMWFBS2hDa09pdXJySS1naVI1ZWVTRWFoRndXWERtdl9BdzQ5cDZR?oc=5",
+          "tarih": "Tue, 08 Dec 2026 07:50:00 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Uzbekistan to build Smart Water Innovation Center - Qazinform",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Uzbekistan to build Smart Water Innovation Center - Qazinform",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXk5SHRqaVNvRE5LUDlWa2RsWmVMNzhoMnA2ZlZwLW1WTVk5ZFZCTkthUlB3M2pQMTlSNVdDZ0o2UjhHR3FuYWtGbWdrTGRWYnZLM2V1bVNVbXB6R2dlSE56SkIyOEx2WWF6THZlaTZ2OXRDTzZpaXFsRkhKYkJmX0xOZ0NlSS1qa1NB0gGLAUFVX3lxTE1sYkh4M19PaDVVUmE5NER1cVpELTd5blVPdFVJaEc1cy1NQTVsSG1aUGdBbGNUVFo4RUpFd3dvUEROVjF0eFhxeXljX0xHNlJ4d3NCcHAxRkc3YkNJUTdjVjdMX2tyMlJWRnhXT0tUTGkxZGE3ZWtmalFVWllPTXpFWG5vLWtjU2FOam8?oc=5",
+          "tarih": "Tue, 08 Dec 2026 09:04:49 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261208_071125",
       "gun": "08.12.2026",
       "saat": "07:11",
@@ -950,26 +980,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261122_155819",
-      "gun": "22.11.2026",
-      "saat": "15:58",
-      "ogun": "13:00 Öğle Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "GIS",
-          "dil": "İNGİLİZCE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
-          "baslik": "Full Stack Engineer (GO,Golang) — Calico Teknoloji",
-          "ozet": "...• Previous experience of QGIS • Understanding of Geospatial concepts and familiarity with GIS technologies • Understanding of imagery data, its processing, storage, and retrieval • Ex...",
-          "url": "https://tr.linkedin.com/jobs/view/full-stack-engineer-go-golang-at-calico-teknoloji-4491914888",
-          "tarih": "Yayın Tarihi: 2026-11-20"
-        }
-      ]
     }
   ]
 }
