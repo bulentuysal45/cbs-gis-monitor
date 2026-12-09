@@ -1,6 +1,96 @@
 {
   "reports": [
     {
+      "id": "20261209_213716",
+      "gun": "09.12.2026",
+      "saat": "21:37",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 8,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Burdur’da Kaçak Yapılaşmaya Karşı Yeni Dönem! Belediye Havadan Denetleyecek, Kentin Haritası Her Yıl Yenilenecek - Bomba 15",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Burdur’da Kaçak Yapılaşmaya Karşı Yeni Dönem! Belediye Havadan Denetleyecek, Kentin Haritası Her Yıl Yenilenecek - Bomba 15",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0k0UmFaLUxqTGFnYUFpbGxleEhITzd6Y1VSaVFDb25XRy1KalpBWmJ2X2g2TEkxSTBfbkFjMDFDWVR6aXBXbTBmSUY2ajhNVzJEWnVlNTJ3T1hVVWNGNXYzWW5vSXhGOXJyUW1lTjdpY05kMGF5MGlvUFFkRUpfWklHZjlkNzdNZ2gySEM0amZ2RU9CVk5MaWdsUmNSRlduYjlXTWQ3MW1ZYzdPY3BmeXFacUhLRWNwLVM1Y19pMnBDUklhT0NQVmExemUtZw?oc=5",
+          "tarih": "Mon, 07 Dec 2026 07:07:00 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "KUDAKA’dan Ormancılık ve Doğa Turizmine \"Akıllı\" Destek - Bayburt Postası",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: KUDAKA’dan Ormancılık ve Doğa Turizmine \"Akıllı\" Destek - Bayburt Postası",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEJyLXJyZjVDV0dhc25qcmxtakthN0FxdEw4Rnc3aWhIakN2RXhnU1hOa0FZRk9CeUZCM2dyTmxCZG1FZ2gweDJuaGJLVFppbG40UmJOWVBPWnNhYVdBTXlKQXdFNzc5TXN3UUJFNUpGRExwOGc4TzJOcUsyMk9xaUNLd0ZQaEhKeFVRWWNaaw?oc=5",
+          "tarih": "Wed, 09 Dec 2026 06:49:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'da şehirlerin geleceği masaya yatırıldı! Yeni nesil haritacılık kongresi düzenlendi - Bursada Bugün",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bursa'da şehirlerin geleceği masaya yatırıldı! Yeni nesil haritacılık kongresi düzenlendi - Bursada Bugün",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG4zcGt4NUoxQ3NaLWtWMXdvVGJ2M0c0ci10dkl5ZUNQbVRHeEwyYTFjX2RIR3JwMWVJWTZLWVN3ZXVBV3U4eHAwd1BHUXl0RHhHOFlGS1puYXNtZWx3NVFiQ1dEbGIzZG5zdDUxVXhuOVpLY2pWUWg5RWVOTi1vQS1KeTFyT01GNjRxaUlHLXJKREppWGpBY3o2SFlaUEI0Z3A5MnhZVENNb2p5a205QklHc3VucWRHN3JOaVp0Y3Q2RzlKS0hvQVlrVkl3eUtsVUHSAdQBQVVfeXFMT21acmhvNHA3Rk1WdGpZZ203SG1JQk40QTF0Nkg5Mzc1NFVSMGg5eU9XOV8wZDRKQnpuemhldk4wSS1NT2N3M0dfX2xGd1ViR2h2QkJBMkhQb1U3Rm9jNE1iUHpSSElnT0tHZm5rOHVyTDh5XzFWMk1NS1ozaDBUeXJBRU5ibVJsRC14ZEhMZXdGQURfWS13QmhJa1JmVURMM3BUaWU2TmhSN3oxai1hUk9jTF9zTm1jZkE4SlMwMjFXZENlU0h4VHprbm1YNkV3T25nNWY?oc=5",
+          "tarih": "Sun, 06 Dec 2026 09:06:00 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Uzbekistan to build Smart Water Innovation Center - Qazinform",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Uzbekistan to build Smart Water Innovation Center - Qazinform",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGJIeDNfT2g1VVJhOTREdXFaRC03eW5VT3RVSWhHNXMtTUE1bEhtWlBnQWxjVFRaOEVKRXd3b1BETlYxdHhYcXl5Y19MRzZSeHdzQnBwMUZHN2JDSVE3Y1Y3TF9rcjJSVkZ4V09LVExpMWRhN2VrZmpRVVpZT016RVhuby1rY1NhTmpv0gGLAUFVX3lxTE1sYkh4M19PaDVVUmE5NER1cVpELTd5blVPdFVJaEc1cy1NQTVsSG1aUGdBbGNUVFo4RUpFd3dvUEROVjF0eFhxeXljX0xHNlJ4d3NCcHAxRkc3YkNJUTdjVjdMX2tyMlJWRnhXT0tUTGkxZGE3ZWtmalFVWllPTXpFWG5vLWtjU2FOam8?oc=5",
+          "tarih": "Tue, 08 Dec 2026 09:04:58 GMT"
+        },
+        {
+          "kelime": "GIS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Assessment of biogas potential and pollution loads from animal waste, and GIS-based site selection in Bursa, Türkiye - Nature",
+          "ozet": "Haber içeriğinde 'GIS' ifadesi tam eşleşme olarak geçmektedir: Assessment of biogas potential and pollution loads from animal waste, and GIS-based site selection in Bursa, Türkiye - Nature",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOGR3SmY5aE12YmJrUWQ2RWd4T3BWMFVYSUhlRWp1dFNEMjVNcU5ya0NrNENYT05iNUF5ekgyMnNDR0hlWkdvN3BUMjBGbmRnWW5QM3hOS0xMNzlMMmdr?oc=5",
+          "tarih": "Tue, 08 Dec 2026 13:57:48 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Harita Mühendisi — ETC Çevre Teknolojileri",
+          "ozet": "...Harita Mühendisliği bölümlerinden mezun, Ankara'da ikamet eden, Coğrafi Bilgi Sistemleri (CBS/GIS) uygulamalarına hâkim veya öğrenmeye açık, Netcad, ArcGIS, QGIS vb. programları etkin...",
+          "url": "https://tr.linkedin.com/jobs/view/harita-m%C3%BChendisi-at-etc-%C3%A7evre-teknolojileri-4497920419",
+          "tarih": "Yayın Tarihi: 2026-12-09"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Konum Zekâsı Çözümleri Uzman Yardımcısı — MAPit Bilgi Teknolojileri",
+          "ozet": "...e istekli olman. • Öğrendiğini açık ve sade yazabilmen ve İngilizce kaynak okuyabilmen. • CBS bilgisi tercih sebebi. ArcGIS eğitimini işin içinde alacaksın.",
+          "url": "https://tr.linkedin.com/jobs/view/konum-zek%C3%A2s%C4%B1-%C3%A7%C3%B6z%C3%BCmleri-uzman-yard%C4%B1mc%C4%B1s%C4%B1-at-mapit-bilgi-teknolojileri-4497971567",
+          "tarih": "Yayın Tarihi: 2026-12-09"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Gayrimenkul Ekspertiz/Coğrafi Bilgi Sistemleri Uzmanı — Alternatif Bank",
+          "ozet": "...niversitelerin Coğrafi Bilgi Sistemleri, Coğrafi Bilgi Teknolojileri, Uzaktan Algılama ve CBS, Jeodezi ve Fotogrametri Mühendisliği, Harita Mühendisliği, Geomatik Mühendisliği, Coğraf...",
+          "url": "https://tr.linkedin.com/jobs/view/gayrimenkul-ekspertiz-co%C4%9Frafi-bilgi-sistemleri-uzman%C4%B1-at-alternatif-bank-4496483022",
+          "tarih": "Yayın Tarihi: 2026-12-07"
+        }
+      ]
+    },
+    {
       "id": "20261209_041452",
       "gun": "09.12.2026",
       "saat": "04:14",
@@ -979,26 +1069,6 @@
           "ozet": "...de görev almak üzere; saha ölçümleri, haritalama çalışmaları ve Coğrafi Bilgi Sistemleri (CBS) uygulamalarını yürütecek, teknik süreçlerin etkin şekilde yönetilmesine katkı sağlayacak...",
           "url": "https://tr.linkedin.com/jobs/view/harita-m%C3%BChendisi-at-gizli-4493641343",
           "tarih": "Yayın Tarihi: 2026-11-23"
-        }
-      ]
-    },
-    {
-      "id": "20261123_183553",
-      "gun": "23.11.2026",
-      "saat": "18:35",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Üniversitemiz, 2027 Ulusal CBS Günü’ne Ev Sahipliği Yapacak - Gümüşhane Üniversitesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Üniversitemiz, 2027 Ulusal CBS Günü’ne Ev Sahipliği Yapacak - Gümüşhane Üniversitesi",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGFqTE9scG9XdC1tVFFDbUV1M1VCbTZSTDRyTS1rZ1lIZDBNOVRkM0c4SkhhQXFBQ1Jra05ULTg5Sk00cWlFek85WVBrT2RHTTlTSTRKQ2RrQUV3emo5NzA5WEREbTJFdW1Cc3ROSWxXYXVibUMtZVNsNGw3OVMyVDZkTDR2WDczdHE5RTY0NHhrNXVSN2VQUEI2eno0a00?oc=5",
-          "tarih": "Fri, 20 Nov 2026 09:27:12 GMT"
         }
       ]
     }
