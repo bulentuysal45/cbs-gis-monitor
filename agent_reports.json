@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261209_041452",
+      "gun": "09.12.2026",
+      "saat": "04:14",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Niğde’nin geleceği için Akıllı Şehir ve Dijital Dönüşüm Çalıştayı gerçekleştirildi İhlas Haber Ajansı - İhlas Haber Ajansı",
+          "ozet": "🤖 Ajan Özeti: Niğde'de düzenlenen Akıllı Şehir ve Dijital Dönüşüm Çalıştayı kapsamında, kentin sürdürülebilir yönetimi için Coğrafi Bilgi Sistemleri (CBS) ve mekânsal veri odaklı akıllı şehircilik stratejileri değerlendirildi.",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWdaRTZWWk1oYnROZmlrRnFFZ3lPUVE3XzJPU0F0UzhIc21ncWhyTi1Ncmc0cV9QelhzdUFUc1hWV3cxb0pCQlFCTlhhWG04VXYyR3hMbHdvclFoNmRXNEM3Zl9LXzJINWdhWk42Z0lEVVFjVXFtemJEdTRFUjFXTWtwYTExRktnSkw4T1o0U21FTUQ3cE0zdUpoVkZSeUFCRXlWZXBKU3BlVU9Yd2JCM0IxeERrTThZeDBIZVRla281a2Z6dno2blFn?oc=5",
+          "tarih": "Tue, 01 Dec 2026 10:20:50 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261209_004150",
       "gun": "09.12.2026",
       "saat": "00:41",
@@ -979,26 +999,6 @@
           "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Üniversitemiz, 2027 Ulusal CBS Günü’ne Ev Sahipliği Yapacak - Gümüşhane Üniversitesi",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGFqTE9scG9XdC1tVFFDbUV1M1VCbTZSTDRyTS1rZ1lIZDBNOVRkM0c4SkhhQXFBQ1Jra05ULTg5Sk00cWlFek85WVBrT2RHTTlTSTRKQ2RrQUV3emo5NzA5WEREbTJFdW1Cc3ROSWxXYXVibUMtZVNsNGw3OVMyVDZkTDR2WDczdHE5RTY0NHhrNXVSN2VQUEI2eno0a00?oc=5",
           "tarih": "Fri, 20 Nov 2026 09:27:12 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261122_235900",
-      "gun": "22.11.2026",
-      "saat": "23:59",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "COP31'de Deniz Çayırları İçin Kritik Çağrı - Bodrum Kent TV",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: COP31'de Deniz Çayırları İçin Kritik Çağrı - Bodrum Kent TV",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM2xyVHB6MnF6Y0ZXOXozWnM5TGF3YU5EQmhYR2pZUFNwSU1uZmNMNXV4ZVhnak0yc0gwanNCZGtqaElpbTB2TG8yUy1ZQ3VPTnJsMGVNcXdXME9NLXFaUUhqYk9iUzUxQVZubkdqeklwTi1JMnItcUR6M2ZYZlBladIBhgFBVV95cUxNdjBycERyV3FXcUxCcU9tMmtqVXRzaWVhVExJYXcxdkUtdkxpS3VHdFlIUE5BZTNYTlFnVThtVFlqS0FFZ2E2YndqOGJRaXZnaDIyWlRzaFpRSzc0MlFBaXd6NVFtb1p3VDVIRDdFTHhOWTducWdOMGo3TjUzV3pMcDU2akpjdw?oc=5",
-          "tarih": "Wed, 18 Nov 2026 07:47:00 GMT"
         }
       ]
     }
