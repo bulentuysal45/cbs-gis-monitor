@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "20261210_232928",
+      "gun": "10.12.2026",
+      "saat": "23:29",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 6,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Tekirdağ NKÜ’de “Geleceği Haritalamak: Akademi ve Sektörün CBS Vizyonu” Paneli Gerçekleştirildi - Tekirdağ Yeni Haber Gazetesi",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Tekirdağ NKÜ’de “Geleceği Haritalamak: Akademi ve Sektörün CBS Vizyonu” Paneli Gerçekleştirildi - Tekirdağ Yeni Haber Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb29qYllBeGtiOW9QWE9OenNSQTl3c1lWSjA0Y3h6VjZ1ZlI5a2V3SEs3NkR6N3pSVjIwOW00dHlUTDlSbWtYdUJJVkVURXJIeWtNamZCbkQ5X3RBUVhyX0h3NjBtMWtGNWtNTmNzWkNKZzh2RUs4aTRkd1AxakVGRXRYSHQ5aU9sOGNZNXJNcHljSmZyNXU2TkcxLWUyQ0JqcjFFYmxaRUFxU3NlVEotMXg0bkdkX2lnamx0S19taFJabDMwdjdnR1Fqa0xQdw?oc=5",
+          "tarih": "Thu, 10 Dec 2026 13:04:17 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Burdur Belediyesi'nden \"akıllı şehircilik\" için teknolojik yatırım - Anka Haber",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Burdur Belediyesi'nden \"akıllı şehircilik\" için teknolojik yatırım - Anka Haber",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVFNRlY5aUVBOUYtZmkxY2pfc3F3R2MxMlRxanJWREpnVmZ6M2JRV0I0Y3BRcElVUVVkOW4zZGhqRVI3b1NwWjhpWjI0Tk1oSlhmOEhKZElsQm90YVRDNDlEUTlERmRlOHRsVDhsLWtjV1dZcHpiMXU2UEZkbS16blhLR1VvZ0tjWlpxRGR4N0REVXpnMnYzaDQydUF3YTFLQ0Nj?oc=5",
+          "tarih": "Mon, 07 Dec 2026 07:57:12 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa’da yeni nesil haritacılık zirvesi! 3 belediye başkanı aynı masada - Bursa Hayat Gazetesi",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bursa’da yeni nesil haritacılık zirvesi! 3 belediye başkanı aynı masada - Bursa Hayat Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYzhRd0oyT0gtQlZuY1o3RVdsY2FZQUNYbUFBMVpyTVlObFMyWlYwbmNJc3RVOTJRZHQzNWwwRGtiNjJVVkVCWXZzb0daUVdmd1Y3SDRvWVNyLWswMmRVSGc5UXdHeklDZlp6VExBS1ltbG5XZF84QklqbVMxejFzSnlodkIxRnpWbnJNR0ttVlBENmxkWHRGLXluYm5aTlZTLWdwQVNyMnZhcTVWeDV5a3N2TQ?oc=5",
+          "tarih": "Thu, 10 Dec 2026 13:01:41 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "AZERBAYCAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Azerbaijan highlights water management priorities at UN conference - AzerNews",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Azerbaijan highlights water management priorities at UN conference - AzerNews",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xaGh0M0hvVkpfcmpHR0VGemliUGNRdkUzUWxfdUtqQk8wNDV3cklBQU9lQ3ZrOWVjYzBORGlhcmd0ZnhEMDlUUzVRNXlWRzkzbnZwbA?oc=5",
+          "tarih": "Thu, 10 Dec 2026 16:44:00 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Water-Saving and Digital Technologies: Uzbekistan's Strategic Path Toward Water Security - DKNews.kz",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Water-Saving and Digital Technologies: Uzbekistan's Strategic Path Toward Water Security - DKNews.kz",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamNCMnE1U3hKcUFNRzlrNEFYeUc2VHVvT2J4NUdIYVVKbHdzcUduUFFzUHhMeW4xcWQ1Z096eFI5SnVKMW9zRmp4Z1BKSnNOamZTUDd5ZEloNmlxakUyUVZYbmEwX2N0UUZyellzeW5Sb0Z1ZGNIVXFRT2xDNGFvY3R2MUVRNXVtalBNNVhnNU9WdXlWM1pKNjMzVHNjSTA?oc=5",
+          "tarih": "Thu, 10 Dec 2026 11:50:00 GMT"
+        },
+        {
+          "kelime": "GIS",
+          "dil": "İNGİLİZCE",
+          "konum": "AZERBAYCAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Azerbaijan Highlights Water Management Priorities At UN Conference - MENAFN.com",
+          "ozet": "Haber içeriğinde 'GIS' ifadesi tam eşleşme olarak geçmektedir: Azerbaijan Highlights Water Management Priorities At UN Conference - MENAFN.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2pIVEg1WXR3M2Z5Y0h1US1ZeFNVWXRFdlplSEpoZmVmVGZnQW5LRlhDNFFPVFVBdWR3U3hQZnBCRkwxYzJlaVJrMVFOS3lVMHNWTXp5eFdIYjlrMTVWNGRLdnJVX0JJNVc1T2N6aGNHbmlKd19XTmM1aG5HWmluY1p1c1FNRFlfZGxDX0dWN1ZtSm5iUUZLR1VwRVQ?oc=5",
+          "tarih": "Thu, 10 Dec 2026 17:35:08 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261210_083637",
       "gun": "10.12.2026",
       "saat": "08:36",
@@ -1048,15 +1118,6 @@
       "gun": "24.11.2026",
       "saat": "23:28",
       "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261124_182739",
-      "gun": "24.11.2026",
-      "saat": "18:27",
-      "ogun": "18:00 Akşam Maili",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
