@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261210_033203",
+      "gun": "10.12.2026",
+      "saat": "03:32",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261209_213716",
       "gun": "09.12.2026",
       "saat": "21:37",
@@ -1051,26 +1060,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261124_005152",
-      "gun": "24.11.2026",
-      "saat": "00:51",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
-          "baslik": "Harita Mühendisi — Gizli",
-          "ozet": "...de görev almak üzere; saha ölçümleri, haritalama çalışmaları ve Coğrafi Bilgi Sistemleri (CBS) uygulamalarını yürütecek, teknik süreçlerin etkin şekilde yönetilmesine katkı sağlayacak...",
-          "url": "https://tr.linkedin.com/jobs/view/harita-m%C3%BChendisi-at-gizli-4493641343",
-          "tarih": "Yayın Tarihi: 2026-11-23"
-        }
-      ]
     }
   ]
 }
