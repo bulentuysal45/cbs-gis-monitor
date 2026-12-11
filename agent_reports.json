@@ -1,6 +1,66 @@
 {
   "reports": [
     {
+      "id": "20261212_003809",
+      "gun": "12.12.2026",
+      "saat": "00:38",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 5,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "BURSA BÜYÜKŞEHİR’İN İKİ PROJESİNE KENTSEV’DEN ÖDÜL - Yozgat Gazetesi",
+          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi'nin Coğrafi Bilgi Sistemleri (CBS) ve akıllı şehircilik alanında hayata geçirdiği iki projesi, KENTSEV tarafından ödüle layık görüldü.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNnV2NXlFNl9UcmFYdGhadXJZUUthZEZxQmJFanIyd0dvV0RBV2FWUDRmajFuUnZBdXNpTnVINzN0WEhCZFNRQ3ByN25wb2Q2enVkeTQwS0NGN1RYam1FTnhaWnIxazZkY3BhaUNvQVl5UTJVUklIUGc3SUdvUjBXUDdxWF95cnN4aURrOEt2dFFiY21iN0xGeWFoTlhZYU5aMy1EZjRNY3cxQQ?oc=5",
+          "tarih": "Fri, 11 Dec 2026 14:02:09 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa Büyükşehir Belediyesi’nden teknoloji alanında iki başarı! - bursa tv",
+          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi, CBS ve mekânsal bilişim altyapısıyla geliştirdiği teknoloji odaklı belediyecilik projeleriyle çifte ödül kazandı.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUJaUjlfUU05MWRxSDJUejBnQUE5SmVnWmJ4UnpYNkRqRVNEU2pvckdNNzFkUjRQcGRxMnhaZ1poMmZBX1Fpb3dJaENqSkpaSkRCOVNQYXR5dXFtam9MakFQMVpUVmJXeFkyc1pCMHBDYnZnSFdIdERjNS1YOU9OZlFqbzdWMGxlY3dLd2Q0bnotdw?oc=5",
+          "tarih": "Fri, 11 Dec 2026 13:26:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa Büyükşehir’in iki projesine KENTSEV’den ödül - BURSA BÜYÜKŞEHİR BELEDİYESİ",
+          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi Coğrafi Bilgi Sistemleri biriminin yürüttüğü yenilikçi mekânsal projeler, KENTSEV organizasyonunda ödüllendirildi.",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkp2MU9WemJqZ01rMnV3NUJfSlItc1YySlJfWlVmeHVjaXBCdENVZHl6UTlPZHh5UnRTeEUyYjVTcEdJUTNWWDFlTkhaR3d3WjNVR3laVGZnSXFjZlJhZzNZN0dnRkl5OWRGcFJLaWtGd08wMHAyTXdhZWg1Qjk1RnAtS0c5UQ?oc=5",
+          "tarih": "Fri, 11 Dec 2026 12:12:21 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'da yeni nesil haritacılık zirvesi! 3 belediye başkanı aynı masada - Bursa Hayat Gazetesi",
+          "ozet": "🤖 Ajan Özeti: Bursa'da belediye başkanlarının bir araya geldiği yeni nesil haritacılık zirvesinde, Coğrafi Bilgi Sistemleri ve mekânsal veri teknolojilerinin yerel yönetimlerdeki kullanımı masaya yatırıldı.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFFOLVkwMV9tZUNTdVhyZ0pEVjZWNDlmbTNDemtSNEdEWktVMUQ5eTBqenFHdjhsQXpQV0ZPLS1IZ21tSEdXTTVSS0MxV0tPdVlOOXBKLUdDYzd4cHpGeVE2M1VnNWU4TEk3Vl9vR29ZclJLb3JVUlFqQ1RrU2VIdWc5LURMa0w0b0dBN0d2WEN4aWJ3Y29VTjJHeEdZUHV1SEozVHBYS3VxMnF2R2VwaTZMV2JaZVJC?oc=5",
+          "tarih": "Thu, 10 Dec 2026 12:55:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa Büyükşehir Belediyesi’nin iki projesi KentFest 2026’da ödül aldı - Bursa Saati Gazetesi",
+          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi'nin Coğrafi Bilgi Sistemleri tabanlı şehircilik ve teknoloji projeleri, KentFest kapsamında iki ayrı ödüle layık görüldü.",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaU01RVJOZ0VyWndwRHhPOXJhbW9uS253bjNxOWVkdk1UWWhEX2gtWF8yWUQyN21PdUJHcUJRdlpDTkFXNEZIaW1pM3htenNyZTJEZWZlUkpMam5NaDdjd01MQjdKa1c4RElkT3BhN3VDakRoMnlLVlJuTVpDZmRIM2R1Z3doQklnU1YyOEFEZVE0Vmg1TWJYd2tsQUpDNnc?oc=5",
+          "tarih": "Fri, 11 Dec 2026 14:43:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261211_103228",
       "gun": "11.12.2026",
       "saat": "10:32",
@@ -1131,26 +1191,6 @@
           "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Turizm Cenneti Bodrum'da Deniz Çayırlarını Eden Yapılaşma, Kirlilik ve Yoğun Tekne Trafiği COP31 Gündemine Taşındı - Muğla Gazetesi",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObXhzQ1ZjUEplbk84U3ZQbzR2azdWR2dhbHl0bVg3TkdCYXRlWGpGdEZoVzNPcldBc3FsZ1lteUNKai1meUYtSmtlU09TTnFFVHU5bXlNc3RwY2UtSXNtRm8ybjRHY0N5LUR3TjltYTFNX1gwZWduc0xQdmZTMWNBN3pGNlJjeEdsYURaY1dMbkdCMjUyTE9MNmRaOWR5aTRlZEF1SFB4RDE4VjIwYlM3SFhUU0o5QjBJa3VRYXViWUlQZlho?oc=5",
           "tarih": "Thu, 19 Nov 2026 20:46:42 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261125_181301",
-      "gun": "25.11.2026",
-      "saat": "18:13",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Bodrum'daki deniz çayırları, COP31'de ele alındı - egedeyenigun",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Bodrum'daki deniz çayırları, COP31'de ele alındı - egedeyenigun",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81cHhiX0lLcTh6bFJMMnAxRHRwOTBvYW5YZ2dQMG0zT05mbkYtUVh4RF9lekdQUzgtaE5ESTNHQm1nd1YtemthYVlFVFJPWHhVRTlHdzVjRnlmeHluSVpOSnZBb1lQbEcxS2I1b2VxZU9tclNKQ3dWSkQxY1VLQ3M?oc=5",
-          "tarih": "Wed, 18 Nov 2026 12:34:00 GMT"
         }
       ]
     }
