@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261211_103228",
+      "gun": "11.12.2026",
+      "saat": "10:32",
+      "ogun": "08:00 Sabah Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Burdur’da Kaçak Yapılaşmaya Havadan Denetim Dönemi - Akdeniz Gerçek",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Burdur’da Kaçak Yapılaşmaya Havadan Denetim Dönemi - Akdeniz Gerçek",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWdyS3VGeE9UQWZucHVEZ00waHJjV011cklWZkNFZUM3eEN5Z24tbm1RRXJIYm50a1VNZXZ6a2VNamliTjZVcjgxM05BdkI0aHV3NnVPd1lCUlFKRm13dTB5ZU9jOEhKYkFTUFFDRXgxOWVpUjJXZl9nbGQxX2Q3NUZpajk2d3BRZjRsTHAxU0JqN3cwRnRiY25FcWI?oc=5",
+          "tarih": "Mon, 07 Dec 2026 06:40:00 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "BURDUR BELEDİYESİ’NDEN AKILLI ŞEHİRCİLİK İÇİN TEKNOLOJİK YATIRIM - akcagazete.com",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: BURDUR BELEDİYESİ’NDEN AKILLI ŞEHİRCİLİK İÇİN TEKNOLOJİK YATIRIM - akcagazete.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnQ2OGt0TXVtRGhPemo2NnVLUGk0R29KWjJzLVdPRHExa3R4OEtab1QwZ2xwMTBOckVzVUM4ZXFua1ZkSmlmWVZ4Wkg5dkFNSm8wOU1EV0xoNjIzMmRIZWlFV2U4bi12X3hPTEVaZkJ6UDJITllfOWptNlNyQUxNVDNFNUItZnZzenhlY1BTVnV0VEtQdm52OVIwUVZfS19GaVZwTTNuNjFuNG8?oc=5",
+          "tarih": "Mon, 07 Dec 2026 07:49:52 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261211_055949",
       "gun": "11.12.2026",
       "saat": "05:59",
@@ -1123,15 +1153,6 @@
           "tarih": "Wed, 18 Nov 2026 12:34:00 GMT"
         }
       ]
-    },
-    {
-      "id": "20261125_025021",
-      "gun": "25.11.2026",
-      "saat": "02:50",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
