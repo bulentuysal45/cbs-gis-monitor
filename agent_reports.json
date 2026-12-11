@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261211_055949",
+      "gun": "11.12.2026",
+      "saat": "05:59",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bayburt Dahil 3 İlde Ormancılıkta Dijital Dönüşüm Başlıyor - Bayburt Haber",
+          "ozet": "🤖 Ajan Özeti: Bayburt dahil üç ilde ormancılık faaliyetlerini modernize etmek amacıyla Coğrafi Bilgi Sistemleri (CBS) ve dijital mekânsal teknolojilerin kullanımına başlanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlp6MmxVcTFOclAtaWhqbDJzVWhFTDA4MVJBZC1mOHlsdlZ1MFZmWkJCa3V6b2E0ZFY4VEdWaWFSYmJkMlNzVVZZRlhsZ1dSREg1M1FQTGhrUVJYQUxjX2lhZm1YaXpDVHF5SUlDVHBGdVM4NkdIM3dOdThwRVkxcUl4YXdKRmVTNTk4YUJqWXR2N1BDNmNr?oc=5",
+          "tarih": "Tue, 08 Dec 2026 13:01:36 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261210_232928",
       "gun": "10.12.2026",
       "saat": "23:29",
@@ -1108,15 +1128,6 @@
       "id": "20261125_025021",
       "gun": "25.11.2026",
       "saat": "02:50",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261124_232807",
-      "gun": "24.11.2026",
-      "saat": "23:28",
       "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
