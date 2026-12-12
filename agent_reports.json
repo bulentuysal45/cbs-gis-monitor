@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261212_055951",
+      "gun": "12.12.2026",
+      "saat": "05:59",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Kocaeli’nin dijital haritası CBS ile şekilleniyor - MUDANYA Gazetesi - MUDANYA Gazetesi",
+          "ozet": "🤖 Ajan Özeti: Kocaeli'de mekânsal planlama ve belediye hizmetlerini dijitalleştirmek amacıyla kentin güncel dijital haritası Coğrafi Bilgi Sistemleri (CBS) altyapısıyla geliştirilmektedir.",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEw4VWQ0MHdwSk95WGViQm9VSmpFRkYxTm9zUk9Hdll4ODBZdXVxSGRYMzYwMHlsMHNJVUZmMTBsTE5odWFJQjJ3Z3dtTEhnZlNYRUY0N3FSUW9ERXlnMnFPdGNhbEJhTmZIamZaWmd2aUNGSFRENXc5TUZNQXN0MjZ5ZzlGeEFqRjhXNkdHOFdoZzhvR0kyc3Zn0gGaAUFVX3lxTE50TDhVZDQwd3BKT3lYZWJCb1VKakVGRjFOb3NST0d2WXg4MFl1dXFIZFgzNjAweWwwc0lVRmYxMGxMTmh1YUlCMndnd21MSGdmU1hFRjQ3cVJRb0RFeWcycU90Y2FsQmFOZkhqZlpaZ3ZpQ0ZIVEQ1dzlNRk1Bc3QyNnlnOUZ4QWpGOFc2R0c4V2hnOG9HSTJzdmc?oc=5",
+          "tarih": "Fri, 04 Dec 2026 06:45:07 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261212_003809",
       "gun": "12.12.2026",
       "saat": "00:38",
@@ -1173,26 +1193,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261125_224301",
-      "gun": "25.11.2026",
-      "saat": "22:43",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Turizm Cenneti Bodrum'da Deniz Çayırlarını Eden Yapılaşma, Kirlilik ve Yoğun Tekne Trafiği COP31 Gündemine Taşındı - Muğla Gazetesi",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Turizm Cenneti Bodrum'da Deniz Çayırlarını Eden Yapılaşma, Kirlilik ve Yoğun Tekne Trafiği COP31 Gündemine Taşındı - Muğla Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObXhzQ1ZjUEplbk84U3ZQbzR2azdWR2dhbHl0bVg3TkdCYXRlWGpGdEZoVzNPcldBc3FsZ1lteUNKai1meUYtSmtlU09TTnFFVHU5bXlNc3RwY2UtSXNtRm8ybjRHY0N5LUR3TjltYTFNX1gwZWduc0xQdmZTMWNBN3pGNlJjeEdsYURaY1dMbkdCMjUyTE9MNmRaOWR5aTRlZEF1SFB4RDE4VjIwYlM3SFhUU0o5QjBJa3VRYXViWUlQZlho?oc=5",
-          "tarih": "Thu, 19 Nov 2026 20:46:42 GMT"
-        }
-      ]
     }
   ]
 }
