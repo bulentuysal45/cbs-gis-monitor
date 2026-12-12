@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261212_103408",
+      "gun": "12.12.2026",
+      "saat": "10:34",
+      "ogun": "08:00 Sabah Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Büyükşehir’in iki projesi KENTSEV’den ödül aldı - Saray Medya",
+          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi'nin Coğrafi Bilgi Sistemleri (CBS) ve akıllı şehircilik altyapısı kapsamında hayata geçirdiği projeler, Kentsel Dönüşüm ve Şehircilik Vakfı (KENTSEV) tarafından ödüle layık görüldü.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek0yZDhFNGZDS210OXdHUFJYSHZ5anliWVRib3lzZDl4dHRRS3JhUDdqdnBaTU5pX2QtWUxHbzNuREdKbXdzendkaXNuM0VCVFB0QldXa05veHlmcTFQQWRjeTBSdVpmU1lYMXBUVXdxdWY5cWZQNENJZ00wbVNUNlNzMXZqazVLZTdOYTc5clVlUQ?oc=5",
+          "tarih": "Fri, 11 Dec 2026 14:04:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa Büyükşehir Belediyesi, KENTSEV’den İki Proje ile Ödül Aldı - Mersin Haber",
+          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi, kentsel planlama ve mekânsal veri yönetimini destekleyen Coğrafi Bilgi Sistemleri tabanlı çalışmalarıyla KENTSEV'den iki farklı kategoride ödül kazandı.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGo4TldUV3VNZ1Y4SnhrN3ZfaTR6SGlCZkt6NE9tc1ZlaGE1d2N2NlFrSFQtRG9PVU1SeklQd3FYSUk3QjEwSGZrTEtod1hRR1h1c0daN2lubjFzZ0xoZU5heDJ1bGZTTkFTU2RoUEEzY1M5d0QtSDdDcHg3RGJzbTFUcUs2Yy1scWh6RmN3NEp2RGszdTNZcTl6dXcwN2dwSnlwMGJ30gFXQVVfeXFMTmI0SGZJdzZQYmpEVmhqeEUtRjNkNHJ6TDZqaDVvRG9OTFZYR0JfRUxNQkFlQ1NqcV9hbkZrT0xOMnJzNWxDRnFZcUZrdUJJSl9abUwwbFVr?oc=5",
+          "tarih": "Fri, 11 Dec 2026 13:51:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261212_055951",
       "gun": "12.12.2026",
       "saat": "05:59",
@@ -1181,15 +1211,6 @@
       "gun": "26.11.2026",
       "saat": "17:38",
       "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261126_023219",
-      "gun": "26.11.2026",
-      "saat": "02:32",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
