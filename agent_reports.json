@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261212_231953",
+      "gun": "12.12.2026",
+      "saat": "23:19",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Uzbekistan to build Smart Water Innovation Center - jiji press",
+          "ozet": "🤖 Ajan Özeti: Özbekistan'da su kaynaklarının modern yönetimi ve izlenmesi amacıyla kurulacak Akıllı Su İnovasyon Merkezi'nde Coğrafi Bilgi Sistemleri (CBS) ve mekânsal analiz teknolojilerinin kullanılması hedeflenmektedir.",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlS0FESjd4bDRtZ3o1TXBLM0RHOVFyY0hDcVRCY0JaNFk2dTVWYnlHOExRZ2QtbHNocVAxN1llVGE0dk5NX3VVSnFGTnFGOVh6VnRKYlljYkNVUGZNWC1JSVZpZjFqSTQzRV9pYlZaOVNiT2RhZ3ZTeTIyYVZPQQ?oc=5",
+          "tarih": "Tue, 08 Dec 2026 09:11:16 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261212_103408",
       "gun": "12.12.2026",
       "saat": "10:34",
@@ -1205,15 +1225,6 @@
           "tarih": "Thu, 19 Nov 2026 12:58:48 GMT"
         }
       ]
-    },
-    {
-      "id": "20261126_173831",
-      "gun": "26.11.2026",
-      "saat": "17:38",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
