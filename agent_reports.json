@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261213_044535",
+      "gun": "13.12.2026",
+      "saat": "04:45",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS UZMANI",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "GELECEĞİ HARİTALAMAK: AKADEMİ VE SEKTÖRÜN CBS VİZYONU PANELİ - Devrim Gazetesi",
+          "ozet": "Haber içeriğinde 'CBS UZMANI' ifadesi tam eşleşme olarak geçmektedir: GELECEĞİ HARİTALAMAK: AKADEMİ VE SEKTÖRÜN CBS VİZYONU PANELİ - Devrim Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlBjVnV1Uk9uZDZoay1JaGlCbmVkRUlMc3lsTVR6WVFGYXNoaW4zRmpmdndwd0xJekRibU9NTExKTllHOFFQRG9idjNOa0N1WldGNDJoZmlSelFmeE50SEE4ZWdGdlpBamY5eUxMTFRTVDMxbkMxRG8yUTFqLVhDWUt1N29PenowWVNLaTByV2VONnlDcUNtZng3ZnM?oc=5",
+          "tarih": "Fri, 11 Dec 2026 12:00:53 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Türkiye sends 56% of defense exports to NATO, EU members - Türkiye Today",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Türkiye sends 56% of defense exports to NATO, EU members - Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejAxV2doWHduVEt3SnRWTlFIb3M4TGROdFphS3pnbFB6YkRNSi02SURoSV94eF9zeWVYbGRfb2VoQzNKM1RjM3BYNGJpWDJqQzhKekRPTmdpNm9GU2FnMGtDYm1FLU5PMkwyVnAyQkF3VzgyTW5USHhEWnBHZ1Q1SkhmdnBCZG50UmpZUmY5U1J3d1FJUmN2N3dsWXVLWWs?oc=5",
+          "tarih": "Sat, 12 Dec 2026 07:49:12 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261212_231953",
       "gun": "12.12.2026",
       "saat": "23:19",
@@ -1203,26 +1233,6 @@
           "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: View from Belgrade: Efforts of Uzbekistan to ensure Environmental Sustainability deserve Recognition - Dunyo",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWZrSGhkaHBpSE9tOHhyNnEyeUJ4WmE5LWExVXA0MVZVaWVaTTlySlNMc0Z4M1FZTEZKb2ZoWGg3NmhkWmk5d01NY2cwRmd2Mi1GRUNkS3ZOMllQOVA5X19pajZlMmtkdVpwdWVMZmJvQ1JlMU1kYlJqOGdYQUJsendzSjlPM3dWTl8xV2hXR1NyWFdab2NQeEV3?oc=5",
           "tarih": "Thu, 26 Nov 2026 12:31:37 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261126_222356",
-      "gun": "26.11.2026",
-      "saat": "22:23",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Taraklı Dijital Merkez’de yürütülen çalışmalar, COP31 İklim Zirvesi’nde konuşuldu - Ekonomi Gazetesi",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Taraklı Dijital Merkez’de yürütülen çalışmalar, COP31 İklim Zirvesi’nde konuşuldu - Ekonomi Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcWM0RFBaU1lkcmd1eEstNUwwbEhCZXhFWWIzb0lQTEdEMUdMRnhsOE9QMkNlVFJLeWR5M29iaXhKdGRBX1JzZE5lUkRHUGYtWnQ0UDViZm1RcWdpeXJoVzU1T3J6UmlJM21BTWJiemZ5QmN3YlJnOXNncE9GZFExNG5fMnlJWFNkUGNzanRHdVMxSDFCWG11NExRZ1dwSDAycGkwb1FqUnFNZ0trRjl1ZE9xYVpHNU9qSWdLRll6M0xyYmM?oc=5",
-          "tarih": "Thu, 19 Nov 2026 12:58:48 GMT"
         }
       ]
     }
