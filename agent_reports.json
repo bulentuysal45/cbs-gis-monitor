@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261213_223957",
+      "gun": "13.12.2026",
+      "saat": "22:39",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261213_085346",
       "gun": "13.12.2026",
       "saat": "08:53",
@@ -1202,26 +1211,6 @@
           "ozet": "...ery, positioning/navigation, LiDAR mapping, unmanned surveying, construction engineering, GIS, land surveying... Fluency in Uzbekistan and professional level of English – written and...",
           "url": "https://uz.linkedin.com/jobs/view/technical-support-engineer-at-chc-navigation-chcnav-4484937393",
           "tarih": "Yayın Tarihi: 2026-11-27"
-        }
-      ]
-    },
-    {
-      "id": "20261127_173348",
-      "gun": "27.11.2026",
-      "saat": "17:33",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ VERİ İZİNLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Coğrafi veri izinlerinde yeni yönetmelik neleri değiştiriyor? — MUHAMMET AKSAN - İstanbul Ticaret Gazetesi",
-          "ozet": "Haber içeriğinde 'COĞRAFİ VERİ İZİNLERİ' ifadesi tam eşleşme olarak geçmektedir: Coğrafi veri izinlerinde yeni yönetmelik neleri değiştiriyor? — MUHAMMET AKSAN - İstanbul Ticaret Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdC04c0xPSkp1dkpXdm5JZ2FieGgtdWYtX1NURXE5amxhNEdTUmlyYURsZlRkZ05TNlhFb3FnUDJFMWNoOURFRTVFWm83MWRuU3pwaHhpRWhOT1l3ZWdydkhPRWs5M2xYTGl2dmxKNjVzVWpTamhqRkpzY2pXUkZOSi1GckdiZnlqdnVZZTBycVJtTDEtQlhOTmt4eW5ySjFmcWlMTFZxWVBma1ZfeHRQcmdJSk9pX3EtWHpEdUZTRU8?oc=5",
-          "tarih": "Fri, 27 Nov 2026 07:12:27 GMT"
         }
       ]
     }
