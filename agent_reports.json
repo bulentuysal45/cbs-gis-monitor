@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261213_085346",
+      "gun": "13.12.2026",
+      "saat": "08:53",
+      "ogun": "08:00 Sabah Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261213_044535",
       "gun": "13.12.2026",
       "saat": "04:45",
@@ -1213,26 +1222,6 @@
           "ozet": "Haber içeriğinde 'COĞRAFİ VERİ İZİNLERİ' ifadesi tam eşleşme olarak geçmektedir: Coğrafi veri izinlerinde yeni yönetmelik neleri değiştiriyor? — MUHAMMET AKSAN - İstanbul Ticaret Gazetesi",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdC04c0xPSkp1dkpXdm5JZ2FieGgtdWYtX1NURXE5amxhNEdTUmlyYURsZlRkZ05TNlhFb3FnUDJFMWNoOURFRTVFWm83MWRuU3pwaHhpRWhOT1l3ZWdydkhPRWs5M2xYTGl2dmxKNjVzVWpTamhqRkpzY2pXUkZOSi1GckdiZnlqdnVZZTBycVJtTDEtQlhOTmt4eW5ySjFmcWlMTFZxWVBma1ZfeHRQcmdJSk9pX3EtWHpEdUZTRU8?oc=5",
           "tarih": "Fri, 27 Nov 2026 07:12:27 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261127_024005",
-      "gun": "27.11.2026",
-      "saat": "02:40",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
-          "dil": "İNGİLİZCE",
-          "konum": "ÖZBEKİSTAN",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "View from Belgrade: Efforts of Uzbekistan to ensure Environmental Sustainability deserve Recognition - Dunyo",
-          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: View from Belgrade: Efforts of Uzbekistan to ensure Environmental Sustainability deserve Recognition - Dunyo",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWZrSGhkaHBpSE9tOHhyNnEyeUJ4WmE5LWExVXA0MVZVaWVaTTlySlNMc0Z4M1FZTEZKb2ZoWGg3NmhkWmk5d01NY2cwRmd2Mi1GRUNkS3ZOMllQOVA5X19pajZlMmtkdVpwdWVMZmJvQ1JlMU1kYlJqOGdYQUJsendzSjlPM3dWTl8xV2hXR1NyWFdab2NQeEV3?oc=5",
-          "tarih": "Thu, 26 Nov 2026 12:31:37 GMT"
         }
       ]
     }
