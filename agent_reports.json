@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261214_043136",
+      "gun": "14.12.2026",
+      "saat": "04:31",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261213_223957",
       "gun": "13.12.2026",
       "saat": "22:39",
@@ -1193,26 +1202,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261127_221844",
-      "gun": "27.11.2026",
-      "saat": "22:18",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "GIS",
-          "dil": "İNGİLİZCE",
-          "konum": "ÖZBEKİSTAN",
-          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
-          "baslik": "Technical Support Engineer — CHC Navigation | CHCNAV",
-          "ozet": "...ery, positioning/navigation, LiDAR mapping, unmanned surveying, construction engineering, GIS, land surveying... Fluency in Uzbekistan and professional level of English – written and...",
-          "url": "https://uz.linkedin.com/jobs/view/technical-support-engineer-at-chc-navigation-chcnav-4484937393",
-          "tarih": "Yayın Tarihi: 2026-11-27"
-        }
-      ]
     }
   ]
 }
