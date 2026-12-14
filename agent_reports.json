@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261214_083156",
+      "gun": "14.12.2026",
+      "saat": "08:31",
+      "ogun": "08:00 Sabah Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "KOCAELİ’NİN DİJİTAL HARİTASI CBS İLE ŞEKİLLENİYOR - Gölcük Vizyon Gazetesi",
+          "ozet": "🤖 Ajan Özeti: Kocaeli'de kentsel yönetim, altyapı ve planlama süreçlerinin etkinliğini artırmak amacıyla Coğrafi Bilgi Sistemleri (CBS) altyapısıyla şehrin dijital haritası oluşturulmaktadır.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3Z5eHZGbHRkVTRWeF9KcUl3Tkxaa2RBc08xRjJQTUQzS1lkMG1GMzVHankya0U0MHZvOGkwdXA5RXRvYmFwbWVQS0VSTzdqU0Z1RG03RWtHSU9KX3lBYWxKNDl0YnFjSFZnc0RGd1JSNk5fUTVnX0ZCektxSXdBTnVGbkkxZ1pBWnJ5RjJ3eXg4a0ItTUhRQmlWS0otUUJGMEJGMzBNWTA?oc=5",
+          "tarih": "Fri, 04 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261214_043136",
       "gun": "14.12.2026",
       "saat": "04:31",
@@ -1190,15 +1210,6 @@
       "gun": "28.11.2026",
       "saat": "16:48",
       "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261128_022039",
-      "gun": "28.11.2026",
-      "saat": "02:20",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
