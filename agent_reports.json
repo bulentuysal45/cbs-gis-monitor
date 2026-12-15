@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261215_101638",
+      "gun": "15.12.2026",
+      "saat": "10:16",
+      "ogun": "08:00 Sabah Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'nın geleceğine yön veren projeler ödül aldı - Bursa Hayat Gazetesi",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bursa'nın geleceğine yön veren projeler ödül aldı - Bursa Hayat Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUldpcy1wRFF6YmpHTGpKTnpIYVVPaXZGSmphaFZFT01jNmxtbEhVd1NfdWFseTNDakR0a0xtYVZqZFN2aEZMTVBqN0hxRTRES1Z5ZzktX0ZuREdoNmhXTVBKTHd3UTlUZ2RmejNQbFJBcVlEQjB4cWZDSG5VS3JzVk1QaFBSR2NnR21CdlUxQzFVRnAwVjF3ZXdwWUI?oc=5",
+          "tarih": "Fri, 11 Dec 2026 14:09:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Coğrafi Bilgi Sistemi Uzmanı — Bupa Acıbadem Sigorta",
+          "ozet": "...ğrafi Bilgi Sistemi Uzmanı (Seviye 6) Mesleki Yeterlilik Belgesi’ne sahip Üniversitelerin Coğrafi Bilgi Sistemleri, Coğrafi Bilgi Teknolojileri, Uzaktan Algılama ve Coğrafi Bilgi Sistemleri ya da Jeodezi...",
+          "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemi-uzman%C4%B1-at-bupa-ac%C4%B1badem-sigorta-4501971631",
+          "tarih": "Yayın Tarihi: 2026-12-14"
+        }
+      ]
+    },
+    {
       "id": "20261215_005342",
       "gun": "15.12.2026",
       "saat": "00:53",
@@ -1204,26 +1234,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261128_205506",
-      "gun": "28.11.2026",
-      "saat": "20:55",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Bingöl’de Ulusal Coğrafi Bilgi Sistemleri Günü’ne yoğun katılım: Geleceğin şehirleri masaya yatırıldı İhlas Haber Ajansı - İhlas Haber Ajansı",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bingöl’de Ulusal Coğrafi Bilgi Sistemleri Günü’ne yoğun katılım: Geleceğin şehirleri masaya yatırıldı İhlas Haber Ajansı - İhlas Haber Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZjlVT3ZLNHdvd1dvd0d5cXZiRi0zekRPYmtZQVRDN2F3Zmd0MUhUdWdiTkV1dEJqX0NadkhRYTE5SWlLaVdrcDU3cDZWNzdHalFNdENOWlhxZG1mS1ZfSF9SUWNXMmVtVFZ1dTFBbFpiZTk5UnNTaHBHZHktb1JKRTJmTDBvdHVvV21iMEhFN2QxRWlGQmwwRlBPcWxycWY5aW5PMmhOVjdtVFhmeGJlZVljVDZOWjV0WDNORm55N3RoV0luenpzQU96MVV2ZjNnM1REcHEwVUgxNDdmVW85Tnpn?oc=5",
-          "tarih": "Thu, 19 Nov 2026 11:20:58 GMT"
-        }
-      ]
     }
   ]
 }
