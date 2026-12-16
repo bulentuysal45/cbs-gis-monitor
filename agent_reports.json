@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261216_102024",
+      "gun": "16.12.2026",
+      "saat": "10:20",
+      "ogun": "08:00 Sabah Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261216_073804",
       "gun": "16.12.2026",
       "saat": "07:38",
@@ -1203,26 +1212,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261130_010618",
-      "gun": "30.11.2026",
-      "saat": "01:06",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "GIS",
-          "dil": "İNGİLİZCE",
-          "konum": "ÖZBEKİSTAN",
-          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
-          "baslik": "Biodiversity Specialist — Larsen & Toubro",
-          "ozet": "...roved monitoring protocols.Maintain biodiversity monitoring databases, field records, and GIS information.Analyze monitoring results and recommend corrective actions where required.En...",
-          "url": "https://uz.linkedin.com/jobs/view/biodiversity-specialist-at-larsen-toubro-4478565941",
-          "tarih": "Yayın Tarihi: 2026-11-24"
-        }
-      ]
     }
   ]
 }
