@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261216_224516",
+      "gun": "16.12.2026",
+      "saat": "22:45",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa’nın iki projesine KENTSEV’den ödül - hibya.com",
+          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi'nin kentsel dönüşüm ve afet risk analizi projeleri KENTSEV tarafından ödüllendirilirken, çalışmalarda mekânsal planlama ve Coğrafi Bilgi Sistemleri (CBS) altyapısının etkin kullanımı vurgulandı.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Qd1BHclJ5VTdPTml3TVlKZ25sdktxdC16NDhJVkpXWGlZdjVJbkxVdmNUeE1rUUtmakxFSXp6dHlic01aOElCd2prQ0RCSEV2UnRZNjRIaWQ5Sk5SSUg2N244YTZvU19zOFFIbVRwOEYxZw?oc=5",
+          "tarih": "Fri, 11 Dec 2026 13:09:03 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261216_184355",
       "gun": "16.12.2026",
       "saat": "18:43",
@@ -1231,15 +1251,6 @@
       "gun": "01.12.2026",
       "saat": "08:39",
       "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261201_020423",
-      "gun": "01.12.2026",
-      "saat": "02:04",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
