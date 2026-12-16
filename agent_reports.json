@@ -1,6 +1,46 @@
 {
   "reports": [
     {
+      "id": "20261216_184355",
+      "gun": "16.12.2026",
+      "saat": "18:43",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 3,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa Büyükşehir’in iki projesine KENTSEV’den ödül İhlas Haber Ajansı - İhlas Haber Ajansı",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Bursa Büyükşehir’in iki projesine KENTSEV’den ödül İhlas Haber Ajansı - İhlas Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzRLRlZSdkV4RkU4T2tWMkRjZlllc19VOHRScC1YMkVRRUhvU2VlamtPVGhxOWJxWlQwU0V6elZvdThfTkhZQk5HNTN2OHViWWN0d2VYVll2S0dtZzFaUVJlQWo1UGN1eE9LUkRBS081bldacnk5N1p5Q25CTGwwM0Nlc0xDdXZmNHRzeFo2c19pRHlYNHNIVFpZNjBydw?oc=5",
+          "tarih": "Fri, 11 Dec 2026 13:51:46 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ VERİ İZİNLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Coğrafi İşaretli Ürünlerde 1,5 Milyar Avroluk İhracat - Alomaliye",
+          "ozet": "Haber içeriğinde 'COĞRAFİ VERİ İZİNLERİ' ifadesi tam eşleşme olarak geçmektedir: Coğrafi İşaretli Ürünlerde 1,5 Milyar Avroluk İhracat - Alomaliye",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNm9XcFFQM3dhc2VZYnNxY3pIcmI0QlRUdzE0T1NxbmZIU2N5Z0xqSmVaZHVKS2ZIU0d2bktlQXl4Y2c1ZEpnQjNxaEhKQkgwNENLbGQtVDd4MFNXTkhLNTB1RFY5TG8xQ3dRYWdfNTNmT0NWMjJ3TnM5UDdIcVJUbW5HenBMUGhLeUcxU3lHODZZaGhNelE?oc=5",
+          "tarih": "Wed, 16 Dec 2026 09:27:03 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Turkish sports clubs, agencies in spotlight for municipal corruption | Daily Sabah - Daily Sabah",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Turkish sports clubs, agencies in spotlight for municipal corruption | Daily Sabah - Daily Sabah",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUdXNGJqb0hXUmx2YUlKR1dkVnlLOVg2RFBwLVRzVUg3NzUyOXRWbkE0RjlXM28tRS1laUVTUXdRRVRHaDgyeENaUGdPVGZtajNWTUI3QjJJYzQyRlZZdjhmVHN6OXhFdklGRkdjM0tQWjNXSUh4bk5rdjlBdUoweF9CV1AyZnZ0Sk8wSWF1ZlBhX2gteGhvY3FLU3JzU3Q4WHVUWFl2dXVua3Nf0gGyAUFVX3lxTE9SeUp2NDRRbks3RmtpMVdWclZpRldxZG5xdlpuWHZSMU9DTDJaVnl5WFBpSHVjeTNqZGJjamJFYS16WmVGeXV1d2ZrZm9TMy1RLUJnVWxoRWtMcUR0cFJRb1B5V0liRXdxZVBBTzRKNlhwS1dpQTVFeGVRSnRWN1VhR0wwcTJzYzY0SXVsTFUxaE9FNF8xRkJRX0VQWTRrWjFQQ1JLZjktOVlPbVl1SFRxcWc?oc=5",
+          "tarih": "Wed, 16 Dec 2026 11:08:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261216_102024",
       "gun": "16.12.2026",
       "saat": "10:20",
@@ -1200,15 +1240,6 @@
       "gun": "01.12.2026",
       "saat": "02:04",
       "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261130_192748",
-      "gun": "30.11.2026",
-      "saat": "19:27",
-      "ogun": "18:00 Akşam Maili",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
