@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261216_035208",
+      "gun": "16.12.2026",
+      "saat": "03:52",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261215_145649",
       "gun": "15.12.2026",
       "saat": "14:56",
@@ -1214,26 +1223,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261129_165425",
-      "gun": "29.11.2026",
-      "saat": "16:54",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "ASAT, COP31’de dijital su yönetimi ve akıllı altyapı vizyonunu paylaştı - Gün Haber",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: ASAT, COP31’de dijital su yönetimi ve akıllı altyapı vizyonunu paylaştı - Gün Haber",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2o0eklxZDI2MFRrQ0tJNkF3LXhtUVBpZjlvYTBISEkxdUh5X3JFM1Y1d2FPYkVDdEJIR1pjRTNZMkd5SWNLLWpmdHMtWFJ4UHk0Q0o3cEpqY0hZSmZ5NEtzYWMtVXh6b3JLSXkzWXFyWW5DWjlWUzBmZll6dU1Jd2RST1lYbkVMYjU0TnJfTUk5LW9RMFhUV0gxbEs0ckxSWTZRSzJpbmF3Q3dUQnJRcg?oc=5",
-          "tarih": "Thu, 19 Nov 2026 10:16:00 GMT"
-        }
-      ]
     }
   ]
 }
