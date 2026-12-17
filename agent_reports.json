@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261217_223841",
+      "gun": "17.12.2026",
+      "saat": "22:38",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Şehir Plancıları Odası’ndan Bakanlık Teması! Kamuda İstihdam, e-Plan Ve Müelliflik Hakları Masada - Akdeniz Gerçek",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Şehir Plancıları Odası’ndan Bakanlık Teması! Kamuda İstihdam, e-Plan Ve Müelliflik Hakları Masada - Akdeniz Gerçek",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMjBiRTZmSXJqQkdyWEloTEFGNGE2RnpmTnZCcUtLYjcxSTBMVWVSM1dPcEp5Wmx6bmVzdE5OSk5wcThfS3RNc3c0eEdsUkZ5WGVnc1BaTUFpVmJSTkJpQTFjUWNKbXhOdHcxd2JFV3VGU1JHN005dVJtazJwTllXakp1eWN4bWJoZ0ZUWE9faHlQd2swc3ZnVTdNTjhScWx5M0NHbDlpWEFUOUpJQTVJeVpISXFtSVJPa1VNRkZoM2JmcktiOEZpZzNHbHZRcU9Ecnd5cUZ2UlQ?oc=5",
+          "tarih": "Mon, 14 Dec 2026 17:43:08 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261217_191340",
       "gun": "17.12.2026",
       "saat": "19:13",
@@ -1201,15 +1221,6 @@
       "gun": "03.12.2026",
       "saat": "07:30",
       "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261202_160131",
-      "gun": "02.12.2026",
-      "saat": "16:01",
-      "ogun": "18:00 Akşam Maili",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
