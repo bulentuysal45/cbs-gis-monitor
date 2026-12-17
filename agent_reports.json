@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261217_142324",
+      "gun": "17.12.2026",
+      "saat": "14:23",
+      "ogun": "13:00 Öğle Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261217_013353",
       "gun": "17.12.2026",
       "saat": "01:33",
@@ -1223,46 +1232,6 @@
           "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: YALOVA'NIN MUTFAK LEZZETLERİ KİTAP OLDU - sondakika77.com",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHQ1TEIzRkd2N0Z3dlZlNG8yNG5OcjVPTVRwYmJvS0VPR3cwSXk2NVAyZFl0Q1VDTHpOWGdBSG5nUkRhWDVyUHdLQzRwdkIzZkxVWVlmMUZBQXQzcktsblhCQ09RVGFRXzRWaFowSlNOZ3UtOEpHWEtHeEhNVmthS2tYSXJ1OHIyRVlZ?oc=5",
           "tarih": "Wed, 02 Dec 2026 04:19:30 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261202_022236",
-      "gun": "02.12.2026",
-      "saat": "02:22",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 3,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kumluca’da 168 üreticiye dijital sensör - Gün Haber",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Kumluca’da 168 üreticiye dijital sensör - Gün Haber",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnBKaEwyUnJuWTVTWjItV2RaTy14R1BleUVkRlB3MUx2Z2UzTUYzcGdjUU1FLTJEenFXblJCQUlxZGw1U3llNXNxOVNUYWFmRDVnOVJKX245SkljeWZQbWt0d0xEUjFYc08wOFhMZGotLWNRbGh2X0EzdXBPdUVVRS1aSGVBV0U?oc=5",
-          "tarih": "Thu, 19 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
-          "dil": "İNGİLİZCE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Tasoulas to meet Erdogan in Istanbul - Crisis Monitor",
-          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Tasoulas to meet Erdogan in Istanbul - Crisis Monitor",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRmRQUnhnaHdDc1hjRWp1UEYwaFRjTEg2dElNNDBFcU91N2UwazJhZm14LWM5TjNoSEhNWTRlajFTd0pNSHlISHFtMno4TUFkWGM2MjBKU1EwTUlWU3BOMHBnMzQ5M2hvekc0eWhLSVNKOFBRVHV6WVdRNnF3VjZybjNn?oc=5",
-          "tarih": "Sat, 28 Nov 2026 21:58:59 GMT"
-        },
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
-          "baslik": "Coğrafi Bilgi Sistemleri (CBS) Uzmanı — PiriReis Bilişim",
-          "ozet": "Coğrafi Bilgi Sistemleri (CBS) Uzmanı (PiriReis Bilişim) — GENEL NİTELİKLER ODTÜ Teknokent bünyesinde faaliyet gösteren...",
-          "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemleri-cbs-uzman%C4%B1-at-pirireis-bili%C5%9Fim-4494872091",
-          "tarih": "Yayın Tarihi: 2026-12-01"
         }
       ]
     }
