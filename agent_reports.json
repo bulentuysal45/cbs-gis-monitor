@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261218_190143",
+      "gun": "18.12.2026",
+      "saat": "19:01",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "BURSA BÜYÜKŞEHİR’İN İKİ PROJESİNE KENTSEV’DEN ÖDÜL - Yozgat Gazetesi",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: BURSA BÜYÜKŞEHİR’İN İKİ PROJESİNE KENTSEV’DEN ÖDÜL - Yozgat Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkhQSHZHdnByWktlakRHZ0JHX2puVHFfUzNMYkpRa0xvckdYazVOR011eXVLd21ZM1BQbktIVU9EdVprVmkzaW9DcVZZSVZHT2FNUlBEUlBvd1dpRWpHZF9iSGdsSUhkWF9mMHBQaU1QTFRJMVhEeVR1Mi14UGpya2lSbGJ3RkU5TjE2eW5XTjhRZndPWTBLVUJCZmkybmkteGhPcHJ4SDJOMi0yVHFDVg?oc=5",
+          "tarih": "Fri, 11 Dec 2026 14:00:53 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bayburt’ta ormancılık ve doğa turizmi için teknik eğitim desteği İhlas Haber Ajansı - İhlas Haber Ajansı",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Bayburt’ta ormancılık ve doğa turizmi için teknik eğitim desteği İhlas Haber Ajansı - İhlas Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHlTcXJZN29ZM25WMVR1alo1TVlMSy1UekNZT3hGYkNzUVkzMG1oMWVRaTU3a2ZXLWRHRE5WWWk5STNqT1VOYWpablNoSHlObnlpVWY3VFQxcW1GbGtxTEFfY3cxSjRjVzVsU0p1U05HN3BmWVZyaExBUjR1UE53TnBzZU5fbE1TcThqV20yaF9PZzBoNmcwTE81RXd3aUtmNG5FamdmQzFxQzB0RkROMXh5bWU?oc=5",
+          "tarih": "Tue, 08 Dec 2026 12:50:18 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261218_135406",
       "gun": "18.12.2026",
       "saat": "13:54",
@@ -1152,76 +1182,6 @@
           "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: COP31'de deniz çayırları için kritik çağrı: Haritalamadan korumaya geçilmeli - Deniz Haber",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2RHcjNhTy1PNDhQQnM2b19MRzZ0ZHpTUVRMMkl3dkM1M3p1U1M4XzhCZ2xvUnpvWF81VVRuT1hXY3VjZWRlRXMxV3E1LV9CTU9tNnU1TWVXUXZPSXVfNm1lY3hycmVmM2NvV1hGSjd6ZE1hQVlXMDRoUHc4eUx1aGVrcmZtSkhsRDZwRlM1Rzc3YTZ0TDYzS1I2YUNRRGQ1aG9DTHpFOVQ4cXBJVVJyZ3RnSUVsbDcwX0E?oc=5",
           "tarih": "Fri, 20 Nov 2026 08:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261203_151421",
-      "gun": "03.12.2026",
-      "saat": "15:14",
-      "ogun": "13:00 Öğle Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 6,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "KİLİS’TEN GELEN ÖĞRENCİLER BİNGÖL’DE DOĞA HARİKASI YÜZEN ADALAR’A HAYRAN KALDI - Yozgat Gazetesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: KİLİS’TEN GELEN ÖĞRENCİLER BİNGÖL’DE DOĞA HARİKASI YÜZEN ADALAR’A HAYRAN KALDI - Yozgat Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb25OeXdSVVNmY0Z4cGZRNE9ybDU4NHN1bGd0dlJnU1ZwVGNOX3k3UWxsNXBCcUVVdzJFOWpmZXVISGxmbUZramlVZ3l3QXZ0YTJ2dUlURWZDek5rQ0g5UkNFTEFmX0VTTkI0cVZKcnY1UzhCbFZta0F6MmJVUTdMSjlhSXZsTjNIUXJiZzY5Q1pOaEZSXzd3TUpFY0JCS04tRmpQbDFGdXJUOWRRckxzZV9wQmkxdUJ2dHk1VXptQ21IdGM4MlBBQnFYS0hTWDBYTE9OcA?oc=5",
-          "tarih": "Sun, 22 Nov 2026 09:07:15 GMT"
-        },
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Artık atıklardaki plastik ambalajlar: Hollanda'nın bazı bölgelerinde tesis bunları ayırıyor - MojaNiderlandia.pl",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Artık atıklardaki plastik ambalajlar: Hollanda'nın bazı bölgelerinde tesis bunları ayırıyor - MojaNiderlandia.pl",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQak5VNnNvQmdaOXFBZGxuMW1zLURkM0NUc2dvbGgtVkRqWTdZVHgwX2FXbW5uZm0tMmRrRzBGaGd6YW03dE1IQTF1OEVUWHVocXZCUzV4cEwwNlRFdTdVa05Gb003a3JEN3d0OFE1RllhZFpsdG5udXc2STI4bXNQNmVra1FTLWlxRUVxbTFCNlZjZDZha21lcGVCSml6ME5KdTJBdlU5d3ZaaVc1YXQwQzZWclZDaXZoSmJaTU9FT0sxa3RHOGlibXNfaVRzUQ?oc=5",
-          "tarih": "Sat, 28 Nov 2026 15:30:00 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Geleceğin şehirleri masaya yatırıldı - Erzurum Pusula Gazetesi",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Geleceğin şehirleri masaya yatırıldı - Erzurum Pusula Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Y0VINExGM0RqN2pJdGhTUG1JWXcyXzJjRnVYU3NGNGZsaU5FR0h5VXFaOFJEeFpNNnZxZmYyVHZ0RVJlTVdCeVpNempjRDNvZEUyRlgtZEhLTVhYQ2d4TDc0d1NTdXJZaERaOWRWaFNGcG96Y2s5VHoyN2ZNUQ?oc=5",
-          "tarih": "Fri, 20 Nov 2026 06:09:50 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "“Bingöl’ün geleceğini güçlü temeller üzerine inşa edeceğiz” - MİA Haber",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: “Bingöl’ün geleceğini güçlü temeller üzerine inşa edeceğiz” - MİA Haber",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQjN6Q2lVWE9Xc0lOSklTblU3bXBVQ2N4cHVNN2EtQWdZVlpBdGV4ei1FOVJOZVBSUnlPRmJDRFhBX2F2WG83QnlnZExYcEVuTHQ4Y0ZWekFqaFZHckJpZm43YW5VTC1uLTM0OXd3N3MxdWdLREltWEE5b0tTZW1Nak5WekxuWTEyQ1E0N1FjaVdrcDNrQ0ZLQw?oc=5",
-          "tarih": "Fri, 20 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Muğla'nın kültürel mirası 13 ilçede kayıt altına alınacak - DHA | Demirören Haber Ajansı",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Muğla'nın kültürel mirası 13 ilçede kayıt altına alınacak - DHA | Demirören Haber Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFBtTEhZRFVHaEtOdEs4b192eHpZZ2RsVEpkeHRyaVpYMnM2VV9CR3RwVVBWbDJHOWJ2WkJRS1VLUWM4SWtBblFycGp1eFJ1X3ZsYTFuT3B5LTBMNVV2UTdzTlVJelk5aW9wVklRUlRfSF9sUWp4VWp3UUhsMWx2Y1pwYkRaeGJMSjMwSUVJemlXaElwdVdjR1dGeDlfYk0?oc=5",
-          "tarih": "Tue, 01 Dec 2026 12:24:37 GMT"
-        },
-        {
-          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
-          "dil": "İNGİLİZCE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Trump: US will sell F-35s to Turkey, S-400s to go - Crisis Monitor",
-          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Trump: US will sell F-35s to Turkey, S-400s to go - Crisis Monitor",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmpHWmMtbkpQT0l0N2dabC0zRElZYkd3cVJKZllLSjQtamRadF83QXpNWExzR1hyV0I5OHlsRmJTUl9RV1FvZl82LVJBeDNPVDhYYnFRSVFkM0IwMEY4Q2VsV3FsWHdkR3FiS3Q2OVpoM1FHZThjZnkxS3cxNGRwazZ2MzlWY2VoVFp1aURrcVI?oc=5",
-          "tarih": "Tue, 01 Dec 2026 08:00:00 GMT"
         }
       ]
     }
