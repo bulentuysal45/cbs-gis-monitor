@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261218_223829",
+      "gun": "18.12.2026",
+      "saat": "22:38",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Balıkesir Büyükşehir Belediyesi KENTFEST'ten ödülle döndü: Akıllı şehir yönetişimine başarı ödülü - Anka Haber",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Balıkesir Büyükşehir Belediyesi KENTFEST'ten ödülle döndü: Akıllı şehir yönetişimine başarı ödülü - Anka Haber",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0tyXzZIMTkyYURpU1RsWkZaR1BWSFlZR0l1Uk53LV9TZVVPdUg5R3BEVkdGcXdNR2dWWlZEeFpaNE1McUhsdVJZUWZ6UndMWHFwR1E2YzFqelEwTjljdmY1SXJIdG5KMGlKdjRILS1pdDdVdTlLbG8yWVMzRDE4SHlHelZCVUJjYmI4bEg4eGdfUXc3cVBwVUVOX3RYZ1p0ZFNYeDJ0SEtlUTRGU2hELWlWb0x6c3dVcGhjd1FaWVgzLVhIMWhLZTNiY3NYZw?oc=5",
+          "tarih": "Wed, 16 Dec 2026 14:19:50 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261218_190143",
       "gun": "18.12.2026",
       "saat": "19:01",
@@ -1152,36 +1172,6 @@
           "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: From Istanbul to Bodrum: Georgia State Students to Explore Cities as Living Classrooms - Georgia State University News",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDJja093bjZaamU4VDBkamtnVVpEODI1LWt3TDRla0pQUnItanZIMTNXRkRlWEh2TnhEYVNwOVJLbmVhQl8zU0JEQ09ySjJjTW9QajF4WlBQa0p6ODI0SzZVZU5lYVlQNFFyMGFOaDhEb2VtT1paQUtHV3JQa2lLbEE5YloxMV9zdHpGSS1QR3djaTEzZlhUZ0JhSDJOUGNHUURaNm1tRWdJeHZ0QjVuN1pmRkNIekwyVkE?oc=5",
           "tarih": "Wed, 02 Dec 2026 15:02:28 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261203_200830",
-      "gun": "03.12.2026",
-      "saat": "20:08",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 2,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Pasta kesildi, dijital haritalar masaya yattı - Kocaeli’de Dünya CBS Günü kutlandı - Kocaeli Kent Gazetesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Pasta kesildi, dijital haritalar masaya yattı - Kocaeli’de Dünya CBS Günü kutlandı - Kocaeli Kent Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yajg0V1RybXVLUGprRXpFUjJxa3EtcktSQVJVcG83YmVxdFNNcHNXbklJQThTbHhaSGdyaVVmcVprV0VsXzh4TzdGUEFfMHhYRWxhNUI2ejZyV1dQMG02YWJhQXlaS2EzM1dGeTdIajdzVVZF?oc=5",
-          "tarih": "Thu, 03 Dec 2026 16:33:53 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "COP31'de deniz çayırları için kritik çağrı: Haritalamadan korumaya geçilmeli - Deniz Haber",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: COP31'de deniz çayırları için kritik çağrı: Haritalamadan korumaya geçilmeli - Deniz Haber",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2RHcjNhTy1PNDhQQnM2b19MRzZ0ZHpTUVRMMkl3dkM1M3p1U1M4XzhCZ2xvUnpvWF81VVRuT1hXY3VjZWRlRXMxV3E1LV9CTU9tNnU1TWVXUXZPSXVfNm1lY3hycmVmM2NvV1hGSjd6ZE1hQVlXMDRoUHc4eUx1aGVrcmZtSkhsRDZwRlM1Rzc3YTZ0TDYzS1I2YUNRRGQ1aG9DTHpFOVQ4cXBJVVJyZ3RnSUVsbDcwX0E?oc=5",
-          "tarih": "Fri, 20 Nov 2026 08:00:00 GMT"
         }
       ]
     }
