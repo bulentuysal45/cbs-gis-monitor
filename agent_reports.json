@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261219_181939",
+      "gun": "19.12.2026",
+      "saat": "18:19",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "İmamoğlu’nun planlama ajansı modeli üzerinden yolsuzluk - Takvim",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: İmamoğlu’nun planlama ajansı modeli üzerinden yolsuzluk - Takvim",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaU9Pck1sb240cHZ2RFRWX0Y5X3ZhZFQzeWJtYUZzZUlNLTRacGY1dF85dHJnMUZvWFdldUFGclBkcDFSM00zTWQ1OTlsSTVsWENvanJGQ3MxR2l5NG8taE1xN3VrWXJIU2ZtZW5yS3lEWXUyd21EZXRWcXJmNjFjMEtCb0hzcXBrLXh1NXJQOVhLX3UwUDQtVFNrcWtOQUN5?oc=5",
+          "tarih": "Thu, 17 Dec 2026 03:56:23 GMT"
+        },
+        {
+          "kelime": "GIS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Project Coordinator (Biodiversity) — KAB Ecology",
+          "ozet": "...research, biodiversity monitoring or expeditions) · Familiarity in R and/or Python and in GIS applications (QGIS and/or ArcGIS). · Basic birdwatching skills · Good command of written...",
+          "url": "https://tr.linkedin.com/jobs/view/project-coordinator-biodiversity-at-kab-ecology-4502595065",
+          "tarih": "Yayın Tarihi: 2026-12-19"
+        }
+      ]
+    },
+    {
       "id": "20261219_132553",
       "gun": "19.12.2026",
       "saat": "13:25",
@@ -1071,76 +1101,6 @@
           "ozet": "🤖 Ajan Özeti: Kocaeli'de kentin mekansal verileri ve dijital haritası Coğrafi Bilgi Sistemleri (CBS) altyapısıyla güncellenerek akıllı şehir hizmetlerine entegre ediliyor.",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUmFlUUQ3N3J6ZmJVRllKcWNWQktBLURvZVdPN2dCc29hckZzZW9kbDVMY0p5R2tCYjZfdkt1REwtNXdPUjZPZzdqcURZbWtJVDhNRThXU2tocHRoSFlXVzMzQWpIWm80MGVsdl9yVGd5UmNWZnNNSzVHR3ZWMVFNZUtsZUVvNjNjTHZxd3Atb2xBUDZT?oc=5",
           "tarih": "Fri, 04 Dec 2026 06:40:49 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261204_213907",
-      "gun": "04.12.2026",
-      "saat": "21:39",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 6,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Büyükşehir’de “Dünya CBS Günü” kutlandı - Kocaeli Büyükşehir Belediyesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Büyükşehir’de “Dünya CBS Günü” kutlandı - Kocaeli Büyükşehir Belediyesi",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXlFbmR0Ui1wSnlTdU81c0hYNjNVNUdFZklhLWRrUHNlVkNfeUU5aWcyaWxOcHRDYlpUeGlBRFF4Q0hKOXBGZTRUWUhHT1FuSHJJMTRZd3JYUHZqMDJWeUo0VVRfdFptTEhnS0VYbkV6cV9CYVpCSXlsdHBVZjlNUWkyQ2NhNnPSAYwBQVVfeXFMTzFFbnRvYjhqUUNKSV82RDRVal9EVjBHNTdWU0pPc2tFY0YxY2xXMHVldU5fVjRLRUUyX2xCZVBFS1ZkV3lSY1JsNk10UUhkV19kZEpWRkk1M010SGtjMk43Y016ajBrNzZTYWhQR1NBWm85NThxVFBWNVNKV0pVVndBMjFDdzI2SkJNZnQ?oc=5",
-          "tarih": "Thu, 03 Dec 2026 16:30:00 GMT"
-        },
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Büyükşehir’de Dünya CBS Günü kutlandı - İlke Kocaeli",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Büyükşehir’de Dünya CBS Günü kutlandı - İlke Kocaeli",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWVhkU3JMS3BfTG9ldHdFVWFmU2NmUHhNb04yUWRIc1paS3RuZ3dkVUtTQTJpcjUxc1piN04zbDMzc2k2TFBudUIwWElJejdzbWthWnNNcUtmMnZ6dUo4ZnRVYUZyUXRRN0xhZ2ZWWnRNQWp0UUhCUld0NlFOdW01WmxWQjlLQQ?oc=5",
-          "tarih": "Fri, 04 Dec 2026 07:30:45 GMT"
-        },
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kocaeli’nin Dijital Altyapısı CBS ile Güçleniyor - RayHaber",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Kocaeli’nin Dijital Altyapısı CBS ile Güçleniyor - RayHaber",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZVF5dE5saThwQ3hpanRLcUdnMC00b0JTUTVzYmhzRWtzZG9HNFU4VkNJeUJkT21ZMUVWMVJKcXA4QnBIRjRkdU0zeVgtc1B0Mk91bzEyNE92c0tnQ19ubFM4am0zc2swUWVnRWRicmRURWNDLVVLU0VtbFlpVU9tZk1lUQ?oc=5",
-          "tarih": "Fri, 04 Dec 2026 08:51:07 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "İstek Koleji Öğrencileri Denizli Büyükşehir Belediyesi'ni Ziyaret Etti - https://beyazbelgehaber.com/",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: İstek Koleji Öğrencileri Denizli Büyükşehir Belediyesi'ni Ziyaret Etti - https://beyazbelgehaber.com/",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHhzOThlWjNDdnhTb0IzVjBnd3d4WkpvY3FYcVl0WFJMX2RXbnlKRVFaVW5DZndacUtCRm50cVpLdGNEZkN6ZTFDV1h3RFpNLVUxOHFwbjJvTmN6NVoxTWh6M21aRW5pOUVVV1FCM0pYaHI1Nk52OEVSOW5nYzMtbk9zNFN3dkJheTgwWlRpcHdWcWYybTZ4LXdKMTNVZ21yYkdaMHNYZjFqUWtObnc?oc=5",
-          "tarih": "Fri, 04 Dec 2026 11:25:36 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Ömer Alan Kimdir? Kaç Yaşında, Neden Görevden Alındı? - Özgün Kocaeli Gazetesi",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Ömer Alan Kimdir? Kaç Yaşında, Neden Görevden Alındı? - Özgün Kocaeli Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKd1NmM08wRWdjSjBTQzVFcFEyWUtMck5iUW50OURONXJXa3Q0cWNRNnJFMGtTY2Fsd1ZCQ2MzZ3kwRm1BZzU5WW9aQm10LVhYUzAya256Qm5nemdW?oc=5",
-          "tarih": "Sat, 21 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kocaeli'de zemin ve itfaiye bilgileri ayrı dijital sistemlerde takip ediliyor - Çağdaş Kocaeli Gazetesi",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Kocaeli'de zemin ve itfaiye bilgileri ayrı dijital sistemlerde takip ediliyor - Çağdaş Kocaeli Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTU5dzhBa05XclVXUVBmWV9jbnFoWEJXTW8xdEwxQzRGMktZQmFsazNURTNua19sVzFkUWlTWGJHd291MUR6cVJOWGt6Mjl1cEctS2RGTzdGRVYyZDlXU1RzTnpOSXdackFpNy1MUWQxUzhiX2ZkZ1pkd2FUT1ExT044S0tvbzlScDlNck03ZC1UUEJwM1Jv0gGXAUFVX3lxTFBlNTl3OEFrTldyVVdRUGZZX2NucWhYQldNbzF0TDFDNEYyS1lCYWxrM1RFM25rX2xXMWRRaVNYYkd3b3UxRHpxUk5Ya3oyOXVwRy1LZEZPN0ZFVjJkOVdTVHNOek5Jd1pyQWk3LUxRZDFTOGJfZmRnWmR3YVRPUTFPTjhLS29vOVJwOU1yTTdkLVRQQnAzUm8?oc=5",
-          "tarih": "Thu, 03 Dec 2026 17:02:00 GMT"
         }
       ]
     }
