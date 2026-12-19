@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261219_220250",
+      "gun": "19.12.2026",
+      "saat": "22:02",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261219_181939",
       "gun": "19.12.2026",
       "saat": "18:19",
@@ -1081,26 +1090,6 @@
           "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Kocaeli Büyükşehir’de Dünya CBS Günü etkinlikle kutlandı - Aksaray Haberleri",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDdrY1REaW9LaDJmMlJMcVBuZkwxcEJMS2g4S2Y0RlAwdjY5a3h3YVF0THkzZVhFSTh1RG05UnFmNVNFcF9RVWJqNTE1R0FRUzEzZzg4LWFqNU0yMGJqbzJnREJzcTRfVUN6cjBPWnR0bFh2ZGtvdTYybld2Y2Rfd3RWeFg?oc=5",
           "tarih": "Fri, 04 Dec 2026 09:19:56 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261205_012538",
-      "gun": "05.12.2026",
-      "saat": "01:25",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kocaeli'nin dijital haritası CBS ile şekilleniyor - bursa.news",
-          "ozet": "🤖 Ajan Özeti: Kocaeli'de kentin mekansal verileri ve dijital haritası Coğrafi Bilgi Sistemleri (CBS) altyapısıyla güncellenerek akıllı şehir hizmetlerine entegre ediliyor.",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUmFlUUQ3N3J6ZmJVRllKcWNWQktBLURvZVdPN2dCc29hckZzZW9kbDVMY0p5R2tCYjZfdkt1REwtNXdPUjZPZzdqcURZbWtJVDhNRThXU2tocHRoSFlXVzMzQWpIWm80MGVsdl9yVGd5UmNWZnNNSzVHR3ZWMVFNZUtsZUVvNjNjTHZxd3Atb2xBUDZT?oc=5",
-          "tarih": "Fri, 04 Dec 2026 06:40:49 GMT"
         }
       ]
     }
