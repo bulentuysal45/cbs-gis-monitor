@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261219_132553",
+      "gun": "19.12.2026",
+      "saat": "13:25",
+      "ogun": "13:00 Öğle Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261218_223829",
       "gun": "18.12.2026",
       "saat": "22:38",
@@ -1132,46 +1141,6 @@
           "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Kocaeli'de zemin ve itfaiye bilgileri ayrı dijital sistemlerde takip ediliyor - Çağdaş Kocaeli Gazetesi",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTU5dzhBa05XclVXUVBmWV9jbnFoWEJXTW8xdEwxQzRGMktZQmFsazNURTNua19sVzFkUWlTWGJHd291MUR6cVJOWGt6Mjl1cEctS2RGTzdGRVYyZDlXU1RzTnpOSXdackFpNy1MUWQxUzhiX2ZkZ1pkd2FUT1ExT044S0tvbzlScDlNck03ZC1UUEJwM1Jv0gGXAUFVX3lxTFBlNTl3OEFrTldyVVdRUGZZX2NucWhYQldNbzF0TDFDNEYyS1lCYWxrM1RFM25rX2xXMWRRaVNYYkd3b3UxRHpxUk5Ya3oyOXVwRy1LZEZPN0ZFVjJkOVdTVHNOek5Jd1pyQWk3LUxRZDFTOGJfZmRnWmR3YVRPUTFPTjhLS29vOVJwOU1yTTdkLVRQQnAzUm8?oc=5",
           "tarih": "Thu, 03 Dec 2026 17:02:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261204_084045",
-      "gun": "04.12.2026",
-      "saat": "08:40",
-      "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 3,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Büyükşehir’de “Dünya CBS Günü” kutlandı - Kocaeli Büyükşehir Belediyesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Büyükşehir’de “Dünya CBS Günü” kutlandı - Kocaeli Büyükşehir Belediyesi",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUVudG9iOGpRQ0pJXzZENFVqX0RWMEc1N1ZTSk9za0VjRjFjbFcwdWV1Tl9WNEtFRTJfbEJlUEVLVmRXeVJjUmw2TXRRSGRXX2RkSlZGSTUzTXRIa2MyTjdjTXpqMGs3NlNhaFBHU0Fabzk1OHFUUFY1U0pXSlVWd0EyMUN3MjZKQk1mdNIBjAFBVV95cUxPMUVudG9iOGpRQ0pJXzZENFVqX0RWMEc1N1ZTSk9za0VjRjFjbFcwdWV1Tl9WNEtFRTJfbEJlUEVLVmRXeVJjUmw2TXRRSGRXX2RkSlZGSTUzTXRIa2MyTjdjTXpqMGs3NlNhaFBHU0Fabzk1OHFUUFY1U0pXSlVWd0EyMUN3MjZKQk1mdA?oc=5",
-          "tarih": "Thu, 03 Dec 2026 16:36:54 GMT"
-        },
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kocaeli'nin dijital haritası CBS ile şekilleniyor! - Özgün Kocaeli Gazetesi",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Kocaeli'nin dijital haritası CBS ile şekilleniyor! - Özgün Kocaeli Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUWdaUkNUTjR5V0RYRlZMQy1Tb3FxbENNaHVFcnJ4cFlRb3VyS2picVRxc2JOekpuQTFVQU1WYmllUWlsLUowd3lVWnhFSENrZHFxZnhjRk53QVNxRHRZcVpYdkVXNEN6eGRSWWV5ZC15MzA5UlpLektZZi1sWjdZRzFrY1VSY0U?oc=5",
-          "tarih": "Thu, 03 Dec 2026 18:15:00 GMT"
-        },
-        {
-          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
-          "dil": "İNGİLİZCE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "From Istanbul to Bodrum: Georgia State Students to Explore Cities as Living Classrooms - Georgia State University News",
-          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: From Istanbul to Bodrum: Georgia State Students to Explore Cities as Living Classrooms - Georgia State University News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDJja093bjZaamU4VDBkamtnVVpEODI1LWt3TDRla0pQUnItanZIMTNXRkRlWEh2TnhEYVNwOVJLbmVhQl8zU0JEQ09ySjJjTW9QajF4WlBQa0p6ODI0SzZVZU5lYVlQNFFyMGFOaDhEb2VtT1paQUtHV3JQa2lLbEE5YloxMV9zdHpGSS1QR3djaTEzZlhUZ0JhSDJOUGNHUURaNm1tRWdJeHZ0QjVuN1pmRkNIekwyVkE?oc=5",
-          "tarih": "Wed, 02 Dec 2026 15:02:28 GMT"
         }
       ]
     }
