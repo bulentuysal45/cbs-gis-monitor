@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261220_133103",
+      "gun": "20.12.2026",
+      "saat": "13:31",
+      "ogun": "13:00 Öğle Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "GIS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Project Coordinator (Biodiversity) — KAB Ecology",
+          "ozet": "...research, biodiversity monitoring or expeditions) · Familiarity in R and/or Python and in GIS applications (QGIS and/or ArcGIS). · Basic birdwatching skills · Good command of written...",
+          "url": "https://tr.linkedin.com/jobs/view/project-coordinator-biodiversity-at-kab-ecology-4502815673",
+          "tarih": "Yayın Tarihi: 2026-12-20"
+        }
+      ]
+    },
+    {
       "id": "20261219_220250",
       "gun": "19.12.2026",
       "saat": "22:02",
@@ -1062,36 +1082,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261205_165719",
-      "gun": "05.12.2026",
-      "saat": "16:57",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 2,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kocaeli'de CBS projeleri belediye hizmetlerinde kullanılıyor - Alparslan Diyarı",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Kocaeli'de CBS projeleri belediye hizmetlerinde kullanılıyor - Alparslan Diyarı",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkp4T2lmQWw0dWl0dkp4b2hsWXc2Q1NNOGZ3cEF6bmRLVHRBOFlBTTFodGdlVHdobXJ1ZjBRdExMLXk3Y25nTjNTWHJ3OVUzcjc1OC13U2dHcFhlTDB2dnVBTUh1OEJDaWllWUZqWGh3bVBWdUVTM1haSng0dnZfdGtiam1RcVpoVnFpenpkbWszTWRnUFNMWDc4ZGNWNzJMUkRiTWs0SG4?oc=5",
-          "tarih": "Sat, 05 Dec 2026 03:50:00 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kocaeli Büyükşehir’de Dünya CBS Günü etkinlikle kutlandı - Aksaray Haberleri",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Kocaeli Büyükşehir’de Dünya CBS Günü etkinlikle kutlandı - Aksaray Haberleri",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDdrY1REaW9LaDJmMlJMcVBuZkwxcEJMS2g4S2Y0RlAwdjY5a3h3YVF0THkzZVhFSTh1RG05UnFmNVNFcF9RVWJqNTE1R0FRUzEzZzg4LWFqNU0yMGJqbzJnREJzcTRfVUN6cjBPWnR0bFh2ZGtvdTYybld2Y2Rfd3RWeFg?oc=5",
-          "tarih": "Fri, 04 Dec 2026 09:19:56 GMT"
-        }
-      ]
     }
   ]
 }
