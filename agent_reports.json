@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261220_183126",
+      "gun": "20.12.2026",
+      "saat": "18:31",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261220_133103",
       "gun": "20.12.2026",
       "saat": "13:31",
@@ -1073,15 +1082,6 @@
           "tarih": "Yayın Tarihi: 2026-12-03"
         }
       ]
-    },
-    {
-      "id": "20261205_213537",
-      "gun": "05.12.2026",
-      "saat": "21:35",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
