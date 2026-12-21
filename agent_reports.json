@@ -1,6 +1,46 @@
 {
   "reports": [
     {
+      "id": "20261222_012807",
+      "gun": "22.12.2026",
+      "saat": "01:28",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 3,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Balıkesir Büyükşehir Belediyesi KENTFEST’ten ödülle döndü İhlas Haber Ajansı - İhlas Haber Ajansı",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Balıkesir Büyükşehir Belediyesi KENTFEST’ten ödülle döndü İhlas Haber Ajansı - İhlas Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQVA0dmw3eUMxTDU1MGhrUHlBQnRManVtV2Y1di10R0kxYUlnaWZUX2lKUzhPMFU2OXdxakFzZ2lNQVl1UV9qT3NPc0twOEhsYjZncFJCQzJsa0Q3M1Z0R1B2eURJR1ZOZWlXV3BWRnBCUkpOUWtSZDdIazdBbm82Y0FESE5Mbk0tOVhtUTY0ZHlLVm1nUFI2aW55SlFMR3ZyV0FZaHJfUlFWWlZadnc?oc=5",
+          "tarih": "Wed, 16 Dec 2026 13:16:37 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Coğrafi Bilgi Sistemleri Uzmanı — ING Türkiye",
+          "ozet": "Coğrafi Bilgi Sistemleri Uzmanı (ING Türkiye) — ING Müşteri deneyiminde fark yaratan kurum olmak odağıyla, Müşteri...",
+          "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemleri-uzman%C4%B1-at-%C4%B1ng-t%C3%BCrkiye-4502855799",
+          "tarih": "Yayın Tarihi: 2026-12-21"
+        },
+        {
+          "kelime": "GIS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Biodiversity Specialist — Larsen & Toubro",
+          "ozet": "...roved monitoring protocols.Maintain biodiversity monitoring databases, field records, and GIS information.Analyze monitoring results and recommend corrective actions where required.En...",
+          "url": "https://uz.linkedin.com/jobs/view/biodiversity-specialist-at-larsen-toubro-4478579387",
+          "tarih": "Yayın Tarihi: 2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "20261221_223837",
       "gun": "21.12.2026",
       "saat": "22:38",
@@ -982,15 +1022,6 @@
           "tarih": "Mon, 07 Dec 2026 11:55:04 GMT"
         }
       ]
-    },
-    {
-      "id": "20261207_011929",
-      "gun": "07.12.2026",
-      "saat": "01:19",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
