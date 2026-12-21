@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261221_223837",
+      "gun": "21.12.2026",
+      "saat": "22:38",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "ŞENKAYA’DA TARIM PERSONELİNE CBS VE ÇKS EĞİTİMİ! - Erzurum Günebakış",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: ŞENKAYA’DA TARIM PERSONELİNE CBS VE ÇKS EĞİTİMİ! - Erzurum Günebakış",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2FPTnIzaFBlLTRLTmlFQm9LUHp5NC0yU09jd1A5MkRhMTY1NF8xNEFPaURybTR1Y0FReUg1clFJaVdBM0JkeTVPV09oWVFCLWtLQUVXc3hXZWJGTUdXamRycURNLUI3aUQxNlMtN3Jpcjh5VGZTaHhaQl9obXVyVlZEZ0p2ZWNxTnVOdFRFc3EtUUJlTDhn?oc=5",
+          "tarih": "Mon, 21 Dec 2026 13:19:12 GMT"
+        },
+        {
+          "kelime": "GIS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Biodiversity Specialist — Larsen & Toubro",
+          "ozet": "...roved monitoring protocols.Maintain biodiversity monitoring databases, field records, and GIS information.Analyze monitoring results and recommend corrective actions where required.En...",
+          "url": "https://uz.linkedin.com/jobs/view/biodiversity-specialist-at-larsen-toubro-4478568782",
+          "tarih": "Yayın Tarihi: 2026-12-15"
+        }
+      ]
+    },
+    {
       "id": "20261221_153044",
       "gun": "21.12.2026",
       "saat": "15:30",
@@ -958,15 +988,6 @@
       "gun": "07.12.2026",
       "saat": "01:19",
       "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261206_212827",
-      "gun": "06.12.2026",
-      "saat": "21:28",
-      "ogun": "18:00 Akşam Maili",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
