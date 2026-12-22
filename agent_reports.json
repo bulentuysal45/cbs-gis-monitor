@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261222_234543",
+      "gun": "22.12.2026",
+      "saat": "23:45",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Kuraklığa çözüm sunan proje Erzurumlu öğrencilere Türkiye birinciliği getirdi - Son Dakika",
+          "ozet": "🤖 Ajan Özeti: Erzurumlu öğrencilerin kuraklıkla mücadele ve risk analizi amacıyla Coğrafi Bilgi Sistemleri (CBS) teknolojilerini kullanarak geliştirdiği yenilikçi proje Türkiye birinciliği elde etti.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFdqYnIxcnRTMWFZcW1mNDU0VzdkWDZ1ZUgyUjJDeEw0bnRlRUt0MUlfOVBfeE12Y1F0dXdTWDh4c21mTTJ4NGNRb2pQYmhXQVpFRWtkem1sYkRlVEduVkwwb3h6Rm5FVm5MOGlmeWVCWmpkdlVBdWNVbzlQZ0s4cXNERFlFX3R1Vm9wQmpCcVlOS1NmTHhyN2I5am1nQdIBmwFBVV95cUxPRVpXVlVWWC12S0VKVWJOWDJjLUFkNDNjRDZwcjBydlJBem9DLVhXNWVUQlZwNEgzYjNCRnliSDVBRVd1NzFfOTl3RmxyckRZMm4xOVY5a1FLV0VqVjY3aHowUEFZeVF5TU5wMS1ZSkl4ZDZEWWtpZGNKeHg0eXFyaHJlaWZ1d3ZCVWw3d1h1aWZ4aXljeGRaMFNmNA?oc=5",
+          "tarih": "Tue, 22 Dec 2026 12:36:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261222_202148",
       "gun": "22.12.2026",
       "saat": "20:21",
@@ -979,26 +999,6 @@
           "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Uzbekistan to build Smart Water Innovation Center - Qazinform",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXk5SHRqaVNvRE5LUDlWa2RsWmVMNzhoMnA2ZlZwLW1WTVk5ZFZCTkthUlB3M2pQMTlSNVdDZ0o2UjhHR3FuYWtGbWdrTGRWYnZLM2V1bVNVbXB6R2dlSE56SkIyOEx2WWF6THZlaTZ2OXRDTzZpaXFsRkhKYkJmX0xOZ0NlSS1qa1NB0gGLAUFVX3lxTE1sYkh4M19PaDVVUmE5NER1cVpELTd5blVPdFVJaEc1cy1NQTVsSG1aUGdBbGNUVFo4RUpFd3dvUEROVjF0eFhxeXljX0xHNlJ4d3NCcHAxRkc3YkNJUTdjVjdMX2tyMlJWRnhXT0tUTGkxZGE3ZWtmalFVWllPTXpFWG5vLWtjU2FOam8?oc=5",
           "tarih": "Tue, 08 Dec 2026 09:04:49 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261208_071125",
-      "gun": "08.12.2026",
-      "saat": "07:11",
-      "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "GIS",
-          "dil": "İNGİLİZCE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Türkiye’s cooperation in modernising agri sector discussed - Business Recorder",
-          "ozet": "Haber içeriğinde 'GIS' ifadesi tam eşleşme olarak geçmektedir: Türkiye’s cooperation in modernising agri sector discussed - Business Recorder",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ya0g2d1ZxcFZZM3FiR0cteXEwNFI2RDlHYTgyeWZzRkpwa0VWTjE2UjhCcmxWOGNEamxoa2l0Z2QycktQQmdORXN2RlpLVEg3VjhsUFlB0gFWQVVfeXFMTlhrSDZ3VnFwVlkzcWJHRy15cTA0UjZEOUdhODJ5ZnNGSnBrRVZOMTZSOEJybFY4Y0RqbGhraXRnZDJyS1BCZ05Fc3ZGWktUSDdWOGxQWUE?oc=5",
-          "tarih": "Tue, 08 Dec 2026 00:12:15 GMT"
         }
       ]
     }
