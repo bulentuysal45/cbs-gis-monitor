@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261223_233234",
+      "gun": "23.12.2026",
+      "saat": "23:32",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "ING Bank 4 Farklı Pozisyon İçin Personel Alımı Gerçekleştiriyor - Bankacıyım",
+          "ozet": "🤖 Ajan Özeti: ING Bank, bünyesinde istihdam etmek üzere Coğrafi Bilgi Sistemleri Uzmanı pozisyonunun da yer aldığı 4 farklı kadro için personel alımı gerçekleştirmektedir.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGo4aWxVQk9ody1Yc3RvTXNEbXhydXczUzVUaEhxcnhtckM3TFNlcFdEU0NKczFtajF5RE5ESzlsdEdWb01oSXJOMjRFZU5tQVUzSkJQekhyNllnNjZWRm5zVWdyZGtUa25vOGEyT3B0ZjJSMXBtaUxUSFlnbmsxcm9WLU1yYWw0Mk4tRHhJVGlBR1N2YjVaakliRHhENDJqTXA4aHdMV2dFb0k?oc=5",
+          "tarih": "Wed, 23 Dec 2026 11:52:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261223_195853",
       "gun": "23.12.2026",
       "saat": "19:58",
@@ -979,26 +999,6 @@
           "ozet": "...niversitelerin Coğrafi Bilgi Sistemleri, Coğrafi Bilgi Teknolojileri, Uzaktan Algılama ve CBS, Jeodezi ve Fotogrametri Mühendisliği, Harita Mühendisliği, Geomatik Mühendisliği, Coğraf...",
           "url": "https://tr.linkedin.com/jobs/view/gayrimenkul-ekspertiz-co%C4%9Frafi-bilgi-sistemleri-uzman%C4%B1-at-alternatif-bank-4496483022",
           "tarih": "Yayın Tarihi: 2026-12-07"
-        }
-      ]
-    },
-    {
-      "id": "20261209_041452",
-      "gun": "09.12.2026",
-      "saat": "04:14",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Niğde’nin geleceği için Akıllı Şehir ve Dijital Dönüşüm Çalıştayı gerçekleştirildi İhlas Haber Ajansı - İhlas Haber Ajansı",
-          "ozet": "🤖 Ajan Özeti: Niğde'de düzenlenen Akıllı Şehir ve Dijital Dönüşüm Çalıştayı kapsamında, kentin sürdürülebilir yönetimi için Coğrafi Bilgi Sistemleri (CBS) ve mekânsal veri odaklı akıllı şehircilik stratejileri değerlendirildi.",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWdaRTZWWk1oYnROZmlrRnFFZ3lPUVE3XzJPU0F0UzhIc21ncWhyTi1Ncmc0cV9QelhzdUFUc1hWV3cxb0pCQlFCTlhhWG04VXYyR3hMbHdvclFoNmRXNEM3Zl9LXzJINWdhWk42Z0lEVVFjVXFtemJEdTRFUjFXTWtwYTExRktnSkw4T1o0U21FTUQ3cE0zdUpoVkZSeUFCRXlWZXBKU3BlVU9Yd2JCM0IxeERrTThZeDBIZVRla281a2Z6dno2blFn?oc=5",
-          "tarih": "Tue, 01 Dec 2026 10:20:50 GMT"
         }
       ]
     }
