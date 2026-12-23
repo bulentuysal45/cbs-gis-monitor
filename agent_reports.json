@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261223_145655",
+      "gun": "23.12.2026",
+      "saat": "14:56",
+      "ogun": "13:00 Öğle Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Financing the Transition from the Inside: A Practitioner Case Study on Blue Bond and Climate Transition Bond Issuance in Türkiye - United Nations Development Programme",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Financing the Transition from the Inside: A Practitioner Case Study on Blue Bond and Climate Transition Bond Issuance in Türkiye - United Nations Development Programme",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQODY3VFA3Rm9laktwN1RJNHdjOVB1SnJpek1sQk9sSVZ6VTFkQ3JRYjViOXB5bnNjVndkTl90TWdNQ3RCc3FPeDV1OEtfYzQyTWVIc1pXUC1vNS1VejNmRW1QTE13cDJaaDZod3A1ampfVmU1TllhbWR3VkZKT0pkbDNHdmZlTld3ckdiQ3VzSkN1MjFMeENpT1dWZG1RUjlrZUtWS1ZEaHB0emdsVHJuaDB2ZkIta2JnMm1GaWI1TmF4cFpwRjBtZ204ZDBqMU0tSUJFWG5jUUFFU3NaN1lzbnNZbGVzVllNN1czNDVkQ2I5S2Znbnc?oc=5",
+          "tarih": "Tue, 22 Dec 2026 21:57:24 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261222_234543",
       "gun": "22.12.2026",
       "saat": "23:45",
@@ -969,36 +989,6 @@
           "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Bursa’da yeni nesil haritacılık kongresi düzenlendi - MUDANYA Gazetesi - MUDANYA Gazetesi",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdkwtOE54SndCZzUtOV90RHFybm52VU5vZTlqZkRjTFBjcl9QYTBreHg5YWF3X3pmLVg2bFBxN2lpRmxYZnBId1dPVW1PcDdqd2ZpRC1YTS00UjR2NUllMTRMUUItVlVpTmVlSl80T0NLZzVIQm1ud1lFRmhQb0RzMG1Ecm9NYWpPbzJ0Vm5pVFdZSjlOUFNES1FGVjFhd9IBowFBVV95cUxQS01Lc1FoSkV1dDFUZFhyRzBUZ0FXTzBNZUE1ekRRNk5YR0RLNjBUODhpYUp0SkhYY0hVQ3UxRmZkeEdIZy1zT2VsZ0ctMTQ5c2xoOXRURGVfV2gwMUhaeDJtS0p3UklCcEFpTEZNZUl4UTZOMjZUOUlNa3JoaEZkZGZXcTJTWU03TE1hU252WDgwaWVWeS1XUHdrb0V2Nm1leGgw?oc=5",
           "tarih": "Sun, 06 Dec 2026 10:30:05 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261208_190813",
-      "gun": "08.12.2026",
-      "saat": "19:08",
-      "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 2,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Alternatif Bank İstanbul Kadroları İçin Yeni Personel Alım İlanları Yayımladı - Bankacıyım",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ UZMANI' ifadesi tam eşleşme olarak geçmektedir: Alternatif Bank İstanbul Kadroları İçin Yeni Personel Alım İlanları Yayımladı - Bankacıyım",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXZJUzZma1M2Vml0MnpySmFkTDB2ZDFicm1iQXVZaG5JNDVVd0ZHUE9DaFdKWHQtZDlDN2YxT1RqckpkbWh3T2xNaUlURVdDcnFkQjBBRklGT3ZWMkVwQmVfcDJUN0lWZXg5dGsyQ3g3T3R5dUVsYzBTdjJfX0s5bHBheWViTmt3RnVkbmFvVWQtRnhlcGpBMWFBS2hDa09pdXJySS1naVI1ZWVTRWFoRndXWERtdl9BdzQ5cDZR?oc=5",
-          "tarih": "Tue, 08 Dec 2026 07:50:00 GMT"
-        },
-        {
-          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
-          "dil": "İNGİLİZCE",
-          "konum": "ÖZBEKİSTAN",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Uzbekistan to build Smart Water Innovation Center - Qazinform",
-          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Uzbekistan to build Smart Water Innovation Center - Qazinform",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXk5SHRqaVNvRE5LUDlWa2RsWmVMNzhoMnA2ZlZwLW1WTVk5ZFZCTkthUlB3M2pQMTlSNVdDZ0o2UjhHR3FuYWtGbWdrTGRWYnZLM2V1bVNVbXB6R2dlSE56SkIyOEx2WWF6THZlaTZ2OXRDTzZpaXFsRkhKYkJmX0xOZ0NlSS1qa1NB0gGLAUFVX3lxTE1sYkh4M19PaDVVUmE5NER1cVpELTd5blVPdFVJaEc1cy1NQTVsSG1aUGdBbGNUVFo4RUpFd3dvUEROVjF0eFhxeXljX0xHNlJ4d3NCcHAxRkc3YkNJUTdjVjdMX2tyMlJWRnhXT0tUTGkxZGE3ZWtmalFVWllPTXpFWG5vLWtjU2FOam8?oc=5",
-          "tarih": "Tue, 08 Dec 2026 09:04:49 GMT"
         }
       ]
     }
