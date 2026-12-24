@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261224_233139",
+      "gun": "24.12.2026",
+      "saat": "23:31",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "DESKİ’DEN YAPAY ZEKALI ARIZA YÖNETİMİ: DESKOM AI - DENİZLİ METROPOL",
+          "ozet": "🤖 Ajan Özeti: Denizli Su ve Kanalizasyon İdaresi (DESKİ), altyapı arızalarını hızla tespit edip etkin şekilde yönetebilmek amacıyla Coğrafi Bilgi Sistemleri (CBS) ve yapay zeka destekli DESKOM AI sistemini hayata geçirdi.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NlcktSYVhmNXFuTUlWSHhYVVg0OFlOQWM3Q1NZSzBrTmUwTUxQU3RGanpGMHNvSUF6YkYwQTFWMFh1czZtdzZjMTlOZS1yd25wZUlYeFMxOVRCTTBTRXI0Vl9HT1RCQUh3Nmp0U2xWQTAweTRhV2duY0dCQjljaV9Hb2lZamx0ajFwUF8wRnlUdw?oc=5",
+          "tarih": "Thu, 24 Dec 2026 14:09:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261224_195904",
       "gun": "24.12.2026",
       "saat": "19:59",
@@ -933,15 +953,6 @@
           "tarih": "Thu, 10 Dec 2026 17:35:08 GMT"
         }
       ]
-    },
-    {
-      "id": "20261210_083637",
-      "gun": "10.12.2026",
-      "saat": "08:36",
-      "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
