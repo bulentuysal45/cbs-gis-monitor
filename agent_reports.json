@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261224_195904",
+      "gun": "24.12.2026",
+      "saat": "19:59",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "CİN VE BÜYÜ MERAKI SINIR TANIMIYOR - BARTIN HALK GAZETESİ",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: CİN VE BÜYÜ MERAKI SINIR TANIMIYOR - BARTIN HALK GAZETESİ",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSl8wS01RMUxhXzEwVmRJd0NpajBpVjJEM0FJNkluZWhzcWR2RGE1anFKaG1ocF9ZNkk3VFdsdnEtTS16Uy1yakczLWlNTlBpd3RqNThyZ1c2SklmQjlhdHFqSUdFVzQyY0ZzSEE1emZNQmJURkQ5ckNraV9LUjFlTXNCNXo?oc=5",
+          "tarih": "Wed, 23 Dec 2026 13:38:12 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261224_150158",
       "gun": "24.12.2026",
       "saat": "15:01",
@@ -919,15 +939,6 @@
       "gun": "10.12.2026",
       "saat": "08:36",
       "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261210_033203",
-      "gun": "10.12.2026",
-      "saat": "03:32",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
