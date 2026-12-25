@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261225_195934",
+      "gun": "25.12.2026",
+      "saat": "19:59",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Balıkesir'de deprem riskine karşı Japonya ile iş birliği - DHA | Demirören Haber Ajansı",
+          "ozet": "🤖 Ajan Özeti: Balıkesir'de deprem ve afet risklerini azaltma çalışmaları kapsamında Japonya ile yürütülen iş birliğinde, risk haritalama ve veri tabanlı kentsel analizler için Coğrafi Bilgi Sistemleri (CBS) teknolojilerinden faydalanılmaktadır.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzBIR1J6Zlo2eGVVNF9rZk9ZQTI0NVB4cS1uOUp6NDh4RkdOMkRVRmYyYk9LU3Q5Wm5VY0JNNnBLUjVGMzhBbVpEMW95clBYT3lhQ2dNb0gwd1NCcmlGU2tHc2drUXNyc19naVFKWmpINE5YakpGUi0wT25rTUdkdDFOMGN6WU5UempycU4tVGtxcUxHWl91VnZUS205SVZOZkNPOA?oc=5",
+          "tarih": "Thu, 24 Dec 2026 13:39:32 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Cangir: Zemin Yapısı Tek Başına Güvenliği Belirlemez - Yalova Gazetesi",
+          "ozet": "🤖 Ajan Özeti: Deprem güvenliğinde zemin ve yapı ilişkisinin irdelendiği değerlendirmede; zemin risklerinin, fay hatlarının ve yapı stokunun bütünleşik takibinde Coğrafi Bilgi Sistemleri tabanlı mekânsal analizlerin önemine vurgu yapılmaktadır.",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXdiR3dYTUhuNVhxTjJUeWxxV0lJVE5NUUFVbWlhWnNqRmE1N2NxWW8zS3I5VHNQUE9ub1dsVGNjajhNSXd2MVNuVGZZMnhnajQ4TzVNU19xdVRfTmdLUFUwN09aRjI0dXljQTcxX1p1cWtjelhYZUhwcWhlLW9ES1VpYm9sR2lIdFE?oc=5",
+          "tarih": "Tue, 15 Dec 2026 21:02:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261225_145320",
       "gun": "25.12.2026",
       "saat": "14:53",
@@ -911,26 +941,6 @@
           "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: BURDUR BELEDİYESİ’NDEN AKILLI ŞEHİRCİLİK İÇİN TEKNOLOJİK YATIRIM - akcagazete.com",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnQ2OGt0TXVtRGhPemo2NnVLUGk0R29KWjJzLVdPRHExa3R4OEtab1QwZ2xwMTBOckVzVUM4ZXFua1ZkSmlmWVZ4Wkg5dkFNSm8wOU1EV0xoNjIzMmRIZWlFV2U4bi12X3hPTEVaZkJ6UDJITllfOWptNlNyQUxNVDNFNUItZnZzenhlY1BTVnV0VEtQdm52OVIwUVZfS19GaVZwTTNuNjFuNG8?oc=5",
           "tarih": "Mon, 07 Dec 2026 07:49:52 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261211_055949",
-      "gun": "11.12.2026",
-      "saat": "05:59",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Bayburt Dahil 3 İlde Ormancılıkta Dijital Dönüşüm Başlıyor - Bayburt Haber",
-          "ozet": "🤖 Ajan Özeti: Bayburt dahil üç ilde ormancılık faaliyetlerini modernize etmek amacıyla Coğrafi Bilgi Sistemleri (CBS) ve dijital mekânsal teknolojilerin kullanımına başlanıyor.",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlp6MmxVcTFOclAtaWhqbDJzVWhFTDA4MVJBZC1mOHlsdlZ1MFZmWkJCa3V6b2E0ZFY4VEdWaWFSYmJkMlNzVVZZRlhsZ1dSREg1M1FQTGhrUVJYQUxjX2lhZm1YaXpDVHF5SUlDVHBGdVM4NkdIM3dOdThwRVkxcUl4YXdKRmVTNTk4YUJqWXR2N1BDNmNr?oc=5",
-          "tarih": "Tue, 08 Dec 2026 13:01:36 GMT"
         }
       ]
     }
