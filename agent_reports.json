@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261225_232840",
+      "gun": "25.12.2026",
+      "saat": "23:28",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261225_195934",
       "gun": "25.12.2026",
       "saat": "19:59",
@@ -911,36 +920,6 @@
           "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi'nin Coğrafi Bilgi Sistemleri tabanlı şehircilik ve teknoloji projeleri, KentFest kapsamında iki ayrı ödüle layık görüldü.",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaU01RVJOZ0VyWndwRHhPOXJhbW9uS253bjNxOWVkdk1UWWhEX2gtWF8yWUQyN21PdUJHcUJRdlpDTkFXNEZIaW1pM3htenNyZTJEZWZlUkpMam5NaDdjd01MQjdKa1c4RElkT3BhN3VDakRoMnlLVlJuTVpDZmRIM2R1Z3doQklnU1YyOEFEZVE0Vmg1TWJYd2tsQUpDNnc?oc=5",
           "tarih": "Fri, 11 Dec 2026 14:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261211_103228",
-      "gun": "11.12.2026",
-      "saat": "10:32",
-      "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 2,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Burdur’da Kaçak Yapılaşmaya Havadan Denetim Dönemi - Akdeniz Gerçek",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Burdur’da Kaçak Yapılaşmaya Havadan Denetim Dönemi - Akdeniz Gerçek",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWdyS3VGeE9UQWZucHVEZ00waHJjV011cklWZkNFZUM3eEN5Z24tbm1RRXJIYm50a1VNZXZ6a2VNamliTjZVcjgxM05BdkI0aHV3NnVPd1lCUlFKRm13dTB5ZU9jOEhKYkFTUFFDRXgxOWVpUjJXZl9nbGQxX2Q3NUZpajk2d3BRZjRsTHAxU0JqN3cwRnRiY25FcWI?oc=5",
-          "tarih": "Mon, 07 Dec 2026 06:40:00 GMT"
-        },
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "BURDUR BELEDİYESİ’NDEN AKILLI ŞEHİRCİLİK İÇİN TEKNOLOJİK YATIRIM - akcagazete.com",
-          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: BURDUR BELEDİYESİ’NDEN AKILLI ŞEHİRCİLİK İÇİN TEKNOLOJİK YATIRIM - akcagazete.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnQ2OGt0TXVtRGhPemo2NnVLUGk0R29KWjJzLVdPRHExa3R4OEtab1QwZ2xwMTBOckVzVUM4ZXFua1ZkSmlmWVZ4Wkg5dkFNSm8wOU1EV0xoNjIzMmRIZWlFV2U4bi12X3hPTEVaZkJ6UDJITllfOWptNlNyQUxNVDNFNUItZnZzenhlY1BTVnV0VEtQdm52OVIwUVZfS19GaVZwTTNuNjFuNG8?oc=5",
-          "tarih": "Mon, 07 Dec 2026 07:49:52 GMT"
         }
       ]
     }
