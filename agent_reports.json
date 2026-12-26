@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261226_185906",
+      "gun": "26.12.2026",
+      "saat": "18:59",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Erzurumlu öğrenciler Türkiye birincisi oldu - iha",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Erzurumlu öğrenciler Türkiye birincisi oldu - iha",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Qdk5pQmlNX2tmWmFtRmVEc1FJLW1rU0dqSnBtRXhYYkIxeHJIN0Zaek9xa1YwVnVMLXRGNHlIa0JQOG5rV3ZmM04tQm9FT0RVaTl5NFFDNUwxcUxTRVRBd0IzdlJ3anU2MHNnaW82TEZoaHA1cUdWTWh0TUtmQQ?oc=5",
+          "tarih": "Tue, 22 Dec 2026 20:55:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261226_142328",
       "gun": "26.12.2026",
       "saat": "14:23",
@@ -860,26 +880,6 @@
           "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi, kentsel planlama ve mekânsal veri yönetimini destekleyen Coğrafi Bilgi Sistemleri tabanlı çalışmalarıyla KENTSEV'den iki farklı kategoride ödül kazandı.",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGo4TldUV3VNZ1Y4SnhrN3ZfaTR6SGlCZkt6NE9tc1ZlaGE1d2N2NlFrSFQtRG9PVU1SeklQd3FYSUk3QjEwSGZrTEtod1hRR1h1c0daN2lubjFzZ0xoZU5heDJ1bGZTTkFTU2RoUEEzY1M5d0QtSDdDcHg3RGJzbTFUcUs2Yy1scWh6RmN3NEp2RGszdTNZcTl6dXcwN2dwSnlwMGJ30gFXQVVfeXFMTmI0SGZJdzZQYmpEVmhqeEUtRjNkNHJ6TDZqaDVvRG9OTFZYR0JfRUxNQkFlQ1NqcV9hbkZrT0xOMnJzNWxDRnFZcUZrdUJJSl9abUwwbFVr?oc=5",
           "tarih": "Fri, 11 Dec 2026 13:51:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261212_055951",
-      "gun": "12.12.2026",
-      "saat": "05:59",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Kocaeli’nin dijital haritası CBS ile şekilleniyor - MUDANYA Gazetesi - MUDANYA Gazetesi",
-          "ozet": "🤖 Ajan Özeti: Kocaeli'de mekânsal planlama ve belediye hizmetlerini dijitalleştirmek amacıyla kentin güncel dijital haritası Coğrafi Bilgi Sistemleri (CBS) altyapısıyla geliştirilmektedir.",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEw4VWQ0MHdwSk95WGViQm9VSmpFRkYxTm9zUk9Hdll4ODBZdXVxSGRYMzYwMHlsMHNJVUZmMTBsTE5odWFJQjJ3Z3dtTEhnZlNYRUY0N3FSUW9ERXlnMnFPdGNhbEJhTmZIamZaWmd2aUNGSFRENXc5TUZNQXN0MjZ5ZzlGeEFqRjhXNkdHOFdoZzhvR0kyc3Zn0gGaAUFVX3lxTE50TDhVZDQwd3BKT3lYZWJCb1VKakVGRjFOb3NST0d2WXg4MFl1dXFIZFgzNjAweWwwc0lVRmYxMGxMTmh1YUlCMndnd21MSGdmU1hFRjQ3cVJRb0RFeWcycU90Y2FsQmFOZkhqZlpaZ3ZpQ0ZIVEQ1dzlNRk1Bc3QyNnlnOUZ4QWpGOFc2R0c4V2hnOG9HSTJzdmc?oc=5",
-          "tarih": "Fri, 04 Dec 2026 06:45:07 GMT"
         }
       ]
     }
