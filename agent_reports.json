@@ -1,6 +1,46 @@
 {
   "reports": [
     {
+      "id": "20261227_143136",
+      "gun": "27.12.2026",
+      "saat": "14:31",
+      "ogun": "13:00 Öğle Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 3,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "\"BİR HARİTA BİN BAKIŞ\" COĞRAFİ BİLGİ SİSTEMLERİ YARIŞMASI BAŞLIYOR - MEB",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: \"BİR HARİTA BİN BAKIŞ\" COĞRAFİ BİLGİ SİSTEMLERİ YARIŞMASI BAŞLIYOR - MEB",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0pYVExLSGgyb3d0SnB5MWlNbUI3QlJ6NnpfdnQtM2lYTjF3Z2ZoUFRWaXhmQ2NPQXZaaDBJblNPLTdkMl9yVXpEbzNxTlYzTXAxQmR2YXR2eFFCc0pCZWVERmxWUGFJT1dHS0NIMktrMDQ4OTk5aGM4Q0Exdm5lZDNERW53TWktQU90R240R2tMVXBxSS1rZWZuU1htLV94QVpoZ0dJT3k1Q2MxWXZlV0ZkMjA?oc=5",
+          "tarih": "Sun, 27 Dec 2026 09:46:08 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Antalya için zemin haritası çağrısı - Antalya Ekspres",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Antalya için zemin haritası çağrısı - Antalya Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MeTkwUlJSTHhfUGxSUy03ZGpYeVRxYTg1UkRXQjlBTmw0UVNaUDhQNjI2M29XYUJzM3k4ZGdTbkRuRl82MWVWbXZmTGJaSFQ2cFFhcnlsaGxMWi0wZEVsXzRvVXpYY3p5X2hiSVZpRV90VDJHUmZZZg?oc=5",
+          "tarih": "Sun, 27 Dec 2026 07:55:00 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ VERİ İZİNLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Aktif Bank Personel Alımı: Coğrafi Bilgi Sistemleri Uzman Yardımcısı/Uzmanı Aranıyor - Bankacıyım",
+          "ozet": "Haber içeriğinde 'COĞRAFİ VERİ İZİNLERİ' ifadesi tam eşleşme olarak geçmektedir: Aktif Bank Personel Alımı: Coğrafi Bilgi Sistemleri Uzman Yardımcısı/Uzmanı Aranıyor - Bankacıyım",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkk5T2hyNFl1X0VBUjVJcU5lclRUWTJXMVR3dGVscDBTaHUxN0o2TjVBT09CRG5NZC1MbmlBSnJsak5EMnhQTmRqQVNEN3pFX3NoM1llVmtOdEhJWlJnem5oWHdQMTBsbFpmNDEtZUx0SExjY05Xd01oXzRtSzljZGRScG5sQVhlTjV1dUI3R3RsdDNoRkZfQ1B2NkpBSm1vYjVZRlpiS1UxODVweXpITmNiUl9RSFducmdmdkd6aC1iSkp3dXc?oc=5",
+          "tarih": "Fri, 25 Dec 2026 11:04:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261226_222054",
       "gun": "26.12.2026",
       "saat": "22:20",
@@ -839,26 +879,6 @@
           "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Türkiye sends 56% of defense exports to NATO, EU members - Türkiye Today",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejAxV2doWHduVEt3SnRWTlFIb3M4TGROdFphS3pnbFB6YkRNSi02SURoSV94eF9zeWVYbGRfb2VoQzNKM1RjM3BYNGJpWDJqQzhKekRPTmdpNm9GU2FnMGtDYm1FLU5PMkwyVnAyQkF3VzgyTW5USHhEWnBHZ1Q1SkhmdnBCZG50UmpZUmY5U1J3d1FJUmN2N3dsWXVLWWs?oc=5",
           "tarih": "Sat, 12 Dec 2026 07:49:12 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261212_231953",
-      "gun": "12.12.2026",
-      "saat": "23:19",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
-          "dil": "İNGİLİZCE",
-          "konum": "ÖZBEKİSTAN",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Uzbekistan to build Smart Water Innovation Center - jiji press",
-          "ozet": "🤖 Ajan Özeti: Özbekistan'da su kaynaklarının modern yönetimi ve izlenmesi amacıyla kurulacak Akıllı Su İnovasyon Merkezi'nde Coğrafi Bilgi Sistemleri (CBS) ve mekânsal analiz teknolojilerinin kullanılması hedeflenmektedir.",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlS0FESjd4bDRtZ3o1TXBLM0RHOVFyY0hDcVRCY0JaNFk2dTVWYnlHOExRZ2QtbHNocVAxN1llVGE0dk5NX3VVSnFGTnFGOVh6VnRKYlljYkNVUGZNWC1JSVZpZjFqSTQzRV9pYlZaOVNiT2RhZ3ZTeTIyYVZPQQ?oc=5",
-          "tarih": "Tue, 08 Dec 2026 09:11:16 GMT"
         }
       ]
     }
