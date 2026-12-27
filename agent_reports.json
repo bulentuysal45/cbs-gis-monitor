@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261227_194618",
+      "gun": "27.12.2026",
+      "saat": "19:46",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "\"BİR HARİTA BİN BAKIŞ\" COĞRAFİ BİLGİ SİSTEMLERİ YARIŞMASI BAŞLIYOR - MEB",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: \"BİR HARİTA BİN BAKIŞ\" COĞRAFİ BİLGİ SİSTEMLERİ YARIŞMASI BAŞLIYOR - MEB",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3lTYUxxeXVma2dVNjdqNTdaWXVqWXoweHZnQmQ1WEMxRWlSVkJhRHRDdktWU2ZSbG5saDRYQjVuNzE4b3BocGNBcDkzOXdQdUVvWFZKV01MRVplLTM5aC1IOUdrZUkxLWs3WHdSTmxPb3FYekZFUzFRT2JFMkw1WDNUMm94UmREaE1KdzRIU3I0ZmZwUFBoenU4enpwQy00X3d1MVd1d04tUGlIVTVsSmQzbmpBdkJqZDh3RFFPT1EzY3M?oc=5",
+          "tarih": "Sun, 27 Dec 2026 13:12:41 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Bursa'da liselilere yeni yarışma! MEB duyurdu - Olay Gazetesi Bursa - Olay Gazetesi Bursa",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bursa'da liselilere yeni yarışma! MEB duyurdu - Olay Gazetesi Bursa - Olay Gazetesi Bursa",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZTZrTkp1UURRMzhiZk9pdTF4TjlHVDUxZ185ek1HTVNtOFBadnBkeWFOaFJ2dG5oNXhJT0M2Ql9odjFXcDdTNGJ2Y25NMHZWbFV4NVpBWXczTUY3UzNHRXd0Zm44alhXMEJiSmdMNEd4bzNKRGNSNWN4MXRiOVBaNNIBiAFBVV95cUxQaUVnd0MySnRDN2htTjBnSlhpcmtjTk5ocjBMY0Zoc2hXY1hENHE4N3ExdnZrWi1QOVVFdGNmUEItU042TXh0c1hlMjNqZlBqLXJmWU1zbG9UcjcwdWpMSnFBb08zOUlMdGhTNU5RVmlOMm1PUU8tVUNYZnh2Nm41amVHaksxWkJV?oc=5",
+          "tarih": "Sun, 27 Dec 2026 12:38:41 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261227_143136",
       "gun": "27.12.2026",
       "saat": "14:31",
@@ -851,36 +881,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261213_044535",
-      "gun": "13.12.2026",
-      "saat": "04:45",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 2,
-      "sonuclar": [
-        {
-          "kelime": "CBS UZMANI",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "GELECEĞİ HARİTALAMAK: AKADEMİ VE SEKTÖRÜN CBS VİZYONU PANELİ - Devrim Gazetesi",
-          "ozet": "Haber içeriğinde 'CBS UZMANI' ifadesi tam eşleşme olarak geçmektedir: GELECEĞİ HARİTALAMAK: AKADEMİ VE SEKTÖRÜN CBS VİZYONU PANELİ - Devrim Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlBjVnV1Uk9uZDZoay1JaGlCbmVkRUlMc3lsTVR6WVFGYXNoaW4zRmpmdndwd0xJekRibU9NTExKTllHOFFQRG9idjNOa0N1WldGNDJoZmlSelFmeE50SEE4ZWdGdlpBamY5eUxMTFRTVDMxbkMxRG8yUTFqLVhDWUt1N29PenowWVNLaTByV2VONnlDcUNtZng3ZnM?oc=5",
-          "tarih": "Fri, 11 Dec 2026 12:00:53 GMT"
-        },
-        {
-          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
-          "dil": "İNGİLİZCE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Türkiye sends 56% of defense exports to NATO, EU members - Türkiye Today",
-          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Türkiye sends 56% of defense exports to NATO, EU members - Türkiye Today",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejAxV2doWHduVEt3SnRWTlFIb3M4TGROdFphS3pnbFB6YkRNSi02SURoSV94eF9zeWVYbGRfb2VoQzNKM1RjM3BYNGJpWDJqQzhKekRPTmdpNm9GU2FnMGtDYm1FLU5PMkwyVnAyQkF3VzgyTW5USHhEWnBHZ1Q1SkhmdnBCZG50UmpZUmY5U1J3d1FJUmN2N3dsWXVLWWs?oc=5",
-          "tarih": "Sat, 12 Dec 2026 07:49:12 GMT"
-        }
-      ]
     }
   ]
 }
