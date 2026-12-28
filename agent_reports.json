@@ -1,6 +1,66 @@
 {
   "reports": [
     {
+      "id": "20261228_164938",
+      "gun": "28.12.2026",
+      "saat": "16:49",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 5,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "\"BİR HARİTA BİN BAKIŞ\" COĞRAFİ BİLGİ SİSTEMLERİ YARIŞMASI BAŞLIYOR - MEB",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: \"BİR HARİTA BİN BAKIŞ\" COĞRAFİ BİLGİ SİSTEMLERİ YARIŞMASI BAŞLIYOR - MEB",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHZYaF80QTM0SzRwcDJ5aGpzU0hzSVVjb2lScXhISUN0WFgydElfb3Jzc1VqckVYNFBhbWZ2S21UaHI4ZlJkT0lQS0c5emlhOW9BUVJQei1EakZOblVOclVvRDVCT2NMcGZqUEt0RkxyOUpNYThaZWRPOEN2MDl3Z29KRmVZX0RLMGtzdks4aDhLSmc1TlN6TzVVbHFRbk9kcG03TVBublFWb3FUWGRZZA?oc=5",
+          "tarih": "Sun, 27 Dec 2026 20:01:45 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Nüfus değişimini anlatan 60 harita, Tekirdağ'da düzenlenen sergiyle görücüye çıktı - Son Dakika",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Nüfus değişimini anlatan 60 harita, Tekirdağ'da düzenlenen sergiyle görücüye çıktı - Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONU1CVXZldlhIdFNSbWx1N0JXbnM2LVpuUEJlRFltRTZ1SkJuQXZJYkphMW5ZdHR3LTgyUlNPTi04NEJjVWJvdFVhcFdMMjA3SE1fTU12R3R5Q29SSXdST01rVTc2T1Q4b2FCeUliSzE4VlRJLVh3dWREMWdPT2Y5Y09LWk5ONzJHSDJZOFlnajk2OEt6Y0RvVWtVUdIBlwFBVV95cUxOM1Fmd0x1MjdGQWV1bEtIREItWi1tOHNpNEZzaG5zMXFtWGdOR19id0Iyb0tnTGRscjRLclRNcVRDNl9GMDVPeFNUbEtHVWVONk1NNnlLemd5TVVYMms2cVh4dWFaS0FUcThjWE44aTFtLUlmVDZtME00SUk0Vi0xNDRuZ0M2ZTg5MGNBUUZUTGk0OTZBVklJ?oc=5",
+          "tarih": "Mon, 28 Dec 2026 09:11:07 GMT"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Kırıkkaleli liseliler de “Bir Harita Bin Bakış” yarışmasına katılabilecek - Haber71.Net",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Kırıkkaleli liseliler de “Bir Harita Bin Bakış” yarışmasına katılabilecek - Haber71.Net",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzM3NlJEel9CWjR1dHRoZmlQbzh6N3Y1NDQzNXhkQVdENC1HYVdrVUpQWHI4M0xJLS1vZlM3WldJd09FRHpLeFJTcU8zM2p5dENjVjRhQ0VOM2RGaEF3Q3RPRUpKejNkUlpUdzVVejdCcmVKSlJKOV9CX2pseHlrMmFn?oc=5",
+          "tarih": "Mon, 28 Dec 2026 13:15:21 GMT"
+        },
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Lise Öğrencileri Coğrafi Bilgi Sistemleri Yarışması 2027 - Bilim Şenliği",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Lise Öğrencileri Coğrafi Bilgi Sistemleri Yarışması 2027 - Bilim Şenliği",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWDg1VTlnRTFQX2gzLV8yRHJ0U3dxVERwM0NxMjJON3JuUEFHWWw4bnU1LUZNZHU2bk5vYzdfX0o5TDFzWDBGbkRaclgwMU5NemhxeHZicl9fRUJZTllVMFlGVW5iU1ZFaV9jSDBweDZGZmc3RFN3XzIyZWRJMmJnSzhkODc5YU41U2tPRVZMV01JZDB0?oc=5",
+          "tarih": "Sun, 27 Dec 2026 14:23:30 GMT"
+        },
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "AZERBAYCAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Azercosmos advances SpaceTech commercialization with six startups graduating from Azerbaijan’s first National Space Incubation Program - Satellite Evolution",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Azercosmos advances SpaceTech commercialization with six startups graduating from Azerbaijan’s first National Space Incubation Program - Satellite Evolution",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPamdmLXd1bE1lU0ZNS1E4NVduZ0U5Q0dCQ3QzWko1VjV4dHlZUXJtRExEMlpmZFhDOFNrNzdMX1V2ZHg1ZFZmVHZtRzlkMGZ6c3Zac0REREloa1E3VjZlTU5pZ2xNTkU4Z3JkSDB5WW5hX1RHV0VpZ0xOT0hEcnRYY2xvdndOa3I0LWQxSG5RWjhXazVoS21XNUNaZklNQ29vTDA1QThiQWNBOTJQaE1lQm9UcnROTTVUR1hsQXN3NTFCd3FZQm1VR2xWNTQ0eGtUQ0k0V203dw?oc=5",
+          "tarih": "Mon, 28 Dec 2026 11:51:44 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261227_223358",
       "gun": "27.12.2026",
       "saat": "22:33",
@@ -868,15 +928,6 @@
       "id": "20261214_043136",
       "gun": "14.12.2026",
       "saat": "04:31",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261213_223957",
-      "gun": "13.12.2026",
-      "saat": "22:39",
       "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
