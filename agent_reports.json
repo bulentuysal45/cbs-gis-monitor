@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "id": "20261229_030813",
+      "gun": "29.12.2026",
+      "saat": "03:08",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 2,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Coğrafi Bilgi Sistemleri Uzmanı — Aras Kargo",
+          "ozet": "🤖 Ajan Özeti: Aras Kargo, Genel Müdürlük bünyesindeki operasyonel ve lojistik süreçleri desteklemek üzere lisans mezunu Coğrafi Bilgi Sistemleri (CBS) Uzmanı aramaktadır.",
+          "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemleri-uzman%C4%B1-at-aras-kargo-4504259632",
+          "tarih": "Yayın Tarihi: 2026-12-25"
+        },
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
+          "baslik": "Coğrafi Bilgi Sistemleri Uzmanı — VHV Reasürans A.Ş.",
+          "ozet": "🤖 Ajan Özeti: VHV Reasürans, mekânsal veri yönetimi ile ArcGIS ve QGIS gibi CBS yazılımlarında en az 3 yıl deneyimli Coğrafi Bilgi Sistemleri Uzmanı istihdam edecektir.",
+          "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemleri-uzman%C4%B1-at-vhv-re-4504259588",
+          "tarih": "Yayın Tarihi: 2026-12-25"
+        }
+      ]
+    },
+    {
       "id": "20261228_233425",
       "gun": "28.12.2026",
       "saat": "23:34",
@@ -910,26 +940,6 @@
           "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi, Coğrafi Bilgi Sistemleri (CBS) ve akıllı şehircilik odaklı çalışmalarıyla KentFest etkinliğinde iki farklı ödüle layık görüldü.",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45MVdYQ0MzZ0ZFVFZjdG9PaF9WM0pKd3hSN21vOUxWdFlTTmZRSjBNYjR1UXpNQTYwbFkyaTN6NmRBQWxfUHZmWEZwd0ZHbWd3QkEtblRnWnVoQXJ4dXNuODVsTTNyTkdPbldNcWVuZXhUdUk?oc=5",
           "tarih": "Fri, 11 Dec 2026 19:57:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "20261214_083156",
-      "gun": "14.12.2026",
-      "saat": "08:31",
-      "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "CBS",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "KOCAELİ’NİN DİJİTAL HARİTASI CBS İLE ŞEKİLLENİYOR - Gölcük Vizyon Gazetesi",
-          "ozet": "🤖 Ajan Özeti: Kocaeli'de kentsel yönetim, altyapı ve planlama süreçlerinin etkinliğini artırmak amacıyla Coğrafi Bilgi Sistemleri (CBS) altyapısıyla şehrin dijital haritası oluşturulmaktadır.",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3Z5eHZGbHRkVTRWeF9KcUl3Tkxaa2RBc08xRjJQTUQzS1lkMG1GMzVHankya0U0MHZvOGkwdXA5RXRvYmFwbWVQS0VSTzdqU0Z1RG03RWtHSU9KX3lBYWxKNDl0YnFjSFZnc0RGd1JSNk5fUTVnX0ZCektxSXdBTnVGbkkxZ1pBWnJ5RjJ3eXg4a0ItTUhRQmlWS0otUUJGMEJGMzBNWTA?oc=5",
-          "tarih": "Fri, 04 Dec 2026 08:00:00 GMT"
         }
       ]
     }
