@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261229_204006",
+      "gun": "29.12.2026",
+      "saat": "20:40",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Turgutreis’te Kazıdan Çıkan Manzara Düşündürdü! \"Bodrum Ameliyattan Çıkamayabilir\" - XBodrum",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Turgutreis’te Kazıdan Çıkan Manzara Düşündürdü! \"Bodrum Ameliyattan Çıkamayabilir\" - XBodrum",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejRscmdyeXNOa2tzMHI0MVEwVFFpUnZobDF3NFZaeGlPSXFNSW5kMkI1STlQbmR5YU5uYmhIU0FGQ1ZHa21fZXRiczZqX0I1cGtqZmMyLVhBNnExSGJNWGJFSlpXZ1U4WjIyZ1IxU2hzZzQyTmd0Q3I0cEtlRGxsWVBqTXpxRXdTZGJOYWtFbzk0REZlSjNqRjlOR0FyWXN6QVpGWFpqS3FvWjNBNE5DQWtQb9IBuAFBVV95cUxQeWVOdzlIRWZSRERnRXhiaks0UGRmWFFPM2RDa2tteDNLYmJ4UjlCdnVUVUw3VUpKcW1EVUFJSTFwS0xUR1hTZmgwdVhqVkhtR1JPZml3ekU3WHhlSm5iZy1oTnFGWXVLNVRPREVMSXZrV1lnT3J1UGwwMHVfaG00XzZ4QnpxeEgzMVRrUWtQUE5FQXY1Q21WazNFb1hjaDlHeWdnNVg0Mk5GMDBMV2FEemJSTFNMX0lm?oc=5",
+          "tarih": "Tue, 29 Dec 2026 05:00:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261229_161409",
       "gun": "29.12.2026",
       "saat": "16:14",
@@ -912,36 +932,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261215_101638",
-      "gun": "15.12.2026",
-      "saat": "10:16",
-      "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 2,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Bursa'nın geleceğine yön veren projeler ödül aldı - Bursa Hayat Gazetesi",
-          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: Bursa'nın geleceğine yön veren projeler ödül aldı - Bursa Hayat Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUldpcy1wRFF6YmpHTGpKTnpIYVVPaXZGSmphaFZFT01jNmxtbEhVd1NfdWFseTNDakR0a0xtYVZqZFN2aEZMTVBqN0hxRTRES1Z5ZzktX0ZuREdoNmhXTVBKTHd3UTlUZ2RmejNQbFJBcVlEQjB4cWZDSG5VS3JzVk1QaFBSR2NnR21CdlUxQzFVRnAwVjF3ZXdwWUI?oc=5",
-          "tarih": "Fri, 11 Dec 2026 14:09:00 GMT"
-        },
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
-          "baslik": "Coğrafi Bilgi Sistemi Uzmanı — Bupa Acıbadem Sigorta",
-          "ozet": "...ğrafi Bilgi Sistemi Uzmanı (Seviye 6) Mesleki Yeterlilik Belgesi’ne sahip Üniversitelerin Coğrafi Bilgi Sistemleri, Coğrafi Bilgi Teknolojileri, Uzaktan Algılama ve Coğrafi Bilgi Sistemleri ya da Jeodezi...",
-          "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemi-uzman%C4%B1-at-bupa-ac%C4%B1badem-sigorta-4501971631",
-          "tarih": "Yayın Tarihi: 2026-12-14"
-        }
-      ]
     }
   ]
 }
