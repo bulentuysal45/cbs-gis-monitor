@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261230_152808",
+      "gun": "30.12.2026",
+      "saat": "15:28",
+      "ogun": "13:00 Öğle Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "GEOGRAPHIC INFORMATION SYSTEMS",
+          "dil": "İNGİLİZCE",
+          "konum": "ÖZBEKİSTAN",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Uzbekistan and China strengthen cooperation to address environmental challenges - Uza.uz",
+          "ozet": "Haber içeriğinde 'GEOGRAPHIC INFORMATION SYSTEMS' ifadesi tam eşleşme olarak geçmektedir: Uzbekistan and China strengthen cooperation to address environmental challenges - Uza.uz",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWlRLUNRZmtXV0VaVkRtRl9BRV9EeHBzeFJRRnJFajAtLTc4VWJXcTdlM2NISmtjRFNYMW9aV0lhZFdNckphczM1UU9LbkFrcWJrOWx6V1NNQ3UteHZkd1NtQWlDSUliRkVxTktvOG5ha0Q3aUZPT1puNjlVUm5DVzFkQllGdGVfcTg1bVh0TnZDOUxkZ3ZBQ1RZQ1Vha3NObTZPakU2eG5sRmdNbV9F?oc=5",
+          "tarih": "Wed, 30 Dec 2026 04:55:10 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261230_004710",
       "gun": "30.12.2026",
       "saat": "00:47",
@@ -920,15 +940,6 @@
       "gun": "16.12.2026",
       "saat": "07:38",
       "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261216_035208",
-      "gun": "16.12.2026",
-      "saat": "03:52",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
