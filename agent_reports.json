@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20261231_001038",
+      "gun": "31.12.2026",
+      "saat": "00:10",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261230_202550",
       "gun": "30.12.2026",
       "saat": "20:25",
@@ -934,15 +943,6 @@
           "tarih": "Wed, 16 Dec 2026 11:08:00 GMT"
         }
       ]
-    },
-    {
-      "id": "20261216_102024",
-      "gun": "16.12.2026",
-      "saat": "10:20",
-      "ogun": "08:00 Sabah Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
     }
   ]
 }
