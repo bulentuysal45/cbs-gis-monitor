@@ -1,6 +1,15 @@
 {
   "reports": [
     {
+      "id": "20270101_001711",
+      "gun": "01.01.2027",
+      "saat": "00:17",
+      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 0,
+      "sonuclar": []
+    },
+    {
       "id": "20261231_204010",
       "gun": "31.12.2026",
       "saat": "20:40",
@@ -892,26 +901,6 @@
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
-    },
-    {
-      "id": "20261217_013353",
-      "gun": "17.12.2026",
-      "saat": "01:33",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "GIS",
-          "dil": "İNGİLİZCE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "LinkedIn (Uygulama İçi Yeni İlan)",
-          "baslik": "Data-Driven City Simulation Specialist — Placemaking AI",
-          "ozet": "🤖 Ajan Özeti: Placemaking AI, dijital ikiz ve CBS katmanları üzerinde ulaşım, enerji ve kentsel gelişim senaryolarını simüle edecek Veri Odaklı Şehir Simülasyon Uzmanı aramaktadır.",
-          "url": "https://tr.linkedin.com/jobs/view/data-driven-city-simulation-specialist-at-placemaking-a%C4%B1-4499966906",
-          "tarih": "Yayın Tarihi: 2026-12-14"
-        }
-      ]
     }
   ]
 }
