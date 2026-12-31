@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20261231_204010",
+      "gun": "31.12.2026",
+      "saat": "20:40",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "#Bursa Büyükşehir Belediyesi Akıllı Şehir Ve Kent Bilgi Sistemleri Dairesi Başkanlığı - Bursa Hayat Gazetesi",
+          "ozet": "Haber içeriğinde 'COĞRAFİ BİLGİ SİSTEMLERİ' ifadesi tam eşleşme olarak geçmektedir: #Bursa Büyükşehir Belediyesi Akıllı Şehir Ve Kent Bilgi Sistemleri Dairesi Başkanlığı - Bursa Hayat Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkVkYkV6dTk2T0pwN00yeFhlVmc4RGtPWGtFUGhyU0FHV0xqM1lQaVdCdEl5NEdKWEZaR2ZRNlIwUlJKVkJkTmFpLThSUlRzdkJxQUhtWTZEamljUjNjV0J4akVSNDYzeHRPb0RxcUtDLXREeXVEcldRU01RTG1ESVBPdkl1c2YyTF9FTkV5ekNsOFRfcFdick1YZ2Q3TlF5aHlkZ09ieVJaRGdlUzF1bUM2QkIzQlI3akxUbU9NZDdOZw?oc=5",
+          "tarih": "Sat, 26 Dec 2026 15:43:40 GMT"
+        }
+      ]
+    },
+    {
       "id": "20261231_155003",
       "gun": "31.12.2026",
       "saat": "15:50",
@@ -890,26 +910,6 @@
           "ozet": "🤖 Ajan Özeti: Placemaking AI, dijital ikiz ve CBS katmanları üzerinde ulaşım, enerji ve kentsel gelişim senaryolarını simüle edecek Veri Odaklı Şehir Simülasyon Uzmanı aramaktadır.",
           "url": "https://tr.linkedin.com/jobs/view/data-driven-city-simulation-specialist-at-placemaking-a%C4%B1-4499966906",
           "tarih": "Yayın Tarihi: 2026-12-14"
-        }
-      ]
-    },
-    {
-      "id": "20261216_224516",
-      "gun": "16.12.2026",
-      "saat": "22:45",
-      "ogun": "Otomatik AI Ajan Raporu (08:00 / 13:00 / 18:00)",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 1,
-      "sonuclar": [
-        {
-          "kelime": "COĞRAFİ BİLGİ SİSTEMLERİ",
-          "dil": "TÜRKÇE",
-          "konum": "TÜRKİYE",
-          "kaynak_tipi": "Google Haber / Basın Duyurusu",
-          "baslik": "Bursa’nın iki projesine KENTSEV’den ödül - hibya.com",
-          "ozet": "🤖 Ajan Özeti: Bursa Büyükşehir Belediyesi'nin kentsel dönüşüm ve afet risk analizi projeleri KENTSEV tarafından ödüllendirilirken, çalışmalarda mekânsal planlama ve Coğrafi Bilgi Sistemleri (CBS) altyapısının etkin kullanımı vurgulandı.",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Qd1BHclJ5VTdPTml3TVlKZ25sdktxdC16NDhJVkpXWGlZdjVJbkxVdmNUeE1rUUtmakxFSXp6dHlic01aOElCd2prQ0RCSEV2UnRZNjRIaWQ5Sk5SSUg2N244YTZvU19zOFFIbVRwOEYxZw?oc=5",
-          "tarih": "Fri, 11 Dec 2026 13:09:03 GMT"
         }
       ]
     }
