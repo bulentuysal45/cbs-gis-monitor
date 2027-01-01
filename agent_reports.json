@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "id": "20270101_162033",
+      "gun": "01.01.2027",
+      "saat": "16:20",
+      "ogun": "18:00 Akşam Maili",
+      "mail_gonderildi": true,
+      "toplam_sonuc": 1,
+      "sonuclar": [
+        {
+          "kelime": "CBS",
+          "dil": "TÜRKÇE",
+          "konum": "TÜRKİYE",
+          "kaynak_tipi": "Google Haber / Basın Duyurusu",
+          "baslik": "Uydu görüntüleri Melikgazi ilçesiyle ilgili çarpıcı gerçeği ortaya çıkardı! - Kayseri Olay Haber",
+          "ozet": "Haber içeriğinde 'CBS' ifadesi tam eşleşme olarak geçmektedir: Uydu görüntüleri Melikgazi ilçesiyle ilgili çarpıcı gerçeği ortaya çıkardı! - Kayseri Olay Haber",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOENyMmh5SHdWMjRkUm5taUJheHdBRGEyN1lDMkNlc2FWcFhWOFVfN29nZ2lJUUFJSE84SVdLQUVKVzR4WWhjcUtsVE5HQU1qNEw3cVM2VjRmNUdGbGR5MW5XUDcxU3dJX2xNcmdzUzN6M2ZnU0FOQldBYkdReW0tZDAwdkN1ZGxxLTRlWGVCeldWRmdmak9hdmY3WGxJS1V6a3d5TGRfeHlHN25ZWHlJ?oc=5",
+          "tarih": "Fri, 01 Jan 2027 13:05:36 GMT"
+        }
+      ]
+    },
+    {
       "id": "20270101_001711",
       "gun": "01.01.2027",
       "saat": "00:17",
@@ -889,15 +909,6 @@
       "gun": "17.12.2026",
       "saat": "19:13",
       "ogun": "18:00 Akşam Maili",
-      "mail_gonderildi": true,
-      "toplam_sonuc": 0,
-      "sonuclar": []
-    },
-    {
-      "id": "20261217_142324",
-      "gun": "17.12.2026",
-      "saat": "14:23",
-      "ogun": "13:00 Öğle Maili",
       "mail_gonderildi": true,
       "toplam_sonuc": 0,
       "sonuclar": []
